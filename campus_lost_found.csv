@@ -1,0 +1,1001 @@
+Item_ID,Date_Logged,Day_of_Week,Time_Slot,Location,Category,Color,Description,Has_ID_or_Label,Hours_to_Turn_In,Est_Value_PHP,Recovered
+LF-1000,2026-01-06,Wednesday,Evening (5PM-9PM),Student Center,Books/Notes,White,White textbook information systems,0,4.0,971,1
+LF-1001,2026-01-19,Thursday,Morning (7AM-12PM),Cafeteria,Clothing/Bag,White,White zip-up hoodie jacket,0,6.2,2347,0
+LF-1002,2026-03-05,Wednesday,Afternoon (12PM-5PM),Student Center,Clothing/Bag,Red,Red zip-up hoodie jacket,0,5.9,1597,0
+LF-1003,2026-06-17,Tuesday,Morning (7AM-12PM),Engineering Building,ID/Wallet,White,White coin pouch with transit card,1,2.1,1490,1
+LF-1004,2026-02-13,Saturday,Afternoon (12PM-5PM),Main Library,Books/Notes,Blue,Blue spiral notebook data structures,0,0.7,1095,1
+LF-1005,2026-05-20,Tuesday,Afternoon (12PM-5PM),Gymnasium,Keys,Black,Black dorm room key with keychain,1,5.2,394,1
+LF-1006,2026-02-06,Wednesday,Afternoon (12PM-5PM),Main Library,Books/Notes,Silver,Silver spiral notebook data structures,0,1.0,234,0
+LF-1007,2026-01-09,Wednesday,Afternoon (12PM-5PM),Main Library,ID/Wallet,Red,Red student university id card with lanyard,1,6.6,1670,1
+LF-1008,2026-06-04,Wednesday,Afternoon (12PM-5PM),Engineering Building,Clothing/Bag,Black,Black zip-up hoodie jacket,0,1.2,2223,0
+LF-1009,2026-02-17,Friday,Evening (5PM-9PM),Engineering Building,Clothing/Bag,Red,Red prescription eyeglasses in case,0,6.0,1095,0
+LF-1010,2026-06-08,Tuesday,Evening (5PM-9PM),Student Center,Keys,Gray,Gray dorm room key with keychain,0,2.8,282,1
+LF-1011,2026-05-14,Wednesday,Morning (7AM-12PM),Student Center,Books/Notes,Blue,Blue spiral notebook data structures,0,17.7,541,1
+LF-1012,2026-03-13,Wednesday,Evening (5PM-9PM),Cafeteria,ID/Wallet,Black,Black student university id card with lanyard,1,23.0,954,1
+LF-1013,2026-04-07,Saturday,Morning (7AM-12PM),Main Library,ID/Wallet,White,White leather bi-fold wallet with cash,1,6.5,1081,1
+LF-1014,2026-07-01,Tuesday,Afternoon (12PM-5PM),Gymnasium,Tumbler/Bottle,Silver,Silver insulated stainless steel tumbler,0,3.1,688,0
+LF-1015,2026-01-13,Wednesday,Afternoon (12PM-5PM),Science Hall,Keys,Gray,Gray set of 3 brass keys on ring,0,10.7,353,0
+LF-1016,2026-04-07,Thursday,Evening (5PM-9PM),Main Library,Umbrella,Green,Green compact travel umbrella,0,6.7,489,0
+LF-1017,2026-05-19,Tuesday,Afternoon (12PM-5PM),Student Center,Keys,Green,Green dorm room key with keychain,0,31.7,453,0
+LF-1018,2026-01-25,Wednesday,Afternoon (12PM-5PM),Cafeteria,ID/Wallet,Silver,Silver leather bi-fold wallet with cash,1,6.6,849,1
+LF-1019,2026-02-19,Monday,Evening (5PM-9PM),Engineering Building,Umbrella,White,White compact travel umbrella,1,4.6,198,1
+LF-1020,2026-06-14,Friday,Morning (7AM-12PM),Science Hall,Tumbler/Bottle,White,White hydroflask style bottle with stickers,0,20.9,1192,1
+LF-1021,2026-06-08,Tuesday,Morning (7AM-12PM),Student Center,ID/Wallet,Gray,Gray cardholder with library card,1,11.7,1995,1
+LF-1022,2026-05-19,Monday,Morning (7AM-12PM),Student Center,ID/Wallet,Black,Black leather bi-fold wallet with cash,1,7.8,1162,1
+LF-1023,2026-03-08,Saturday,Morning (7AM-12PM),Engineering Building,Books/Notes,Green,Green binder with printed handouts,0,3.0,826,1
+LF-1024,2026-01-09,Tuesday,Afternoon (12PM-5PM),Admin Building,Keys,Green,Green set of 3 brass keys on ring,1,0.7,313,1
+LF-1025,2026-05-04,Thursday,Morning (7AM-12PM),Student Center,Keys,Green,Green car key fob and padlock key,0,6.6,155,1
+LF-1026,2026-04-10,Friday,Morning (7AM-12PM),Main Library,ID/Wallet,Blue,Blue student university id card with lanyard,1,20.2,1250,1
+LF-1027,2026-03-31,Friday,Morning (7AM-12PM),Engineering Building,Electronics,Black,Black black powerbank 10000mah,0,8.5,10162,1
+LF-1028,2026-04-15,Monday,Morning (7AM-12PM),Main Library,Electronics,Green,Green iphone charger cable and adapter,0,7.8,14015,1
+LF-1029,2026-03-25,Friday,Afternoon (12PM-5PM),Student Center,ID/Wallet,Red,Red coin pouch with transit card,1,0.8,861,1
+LF-1030,2026-04-09,Thursday,Evening (5PM-9PM),Engineering Building,Electronics,Red,Red scientific calculator casio,0,6.7,4500,1
+LF-1031,2026-03-20,Tuesday,Evening (5PM-9PM),Student Center,Books/Notes,Silver,Silver spiral notebook data structures,0,6.9,214,0
+LF-1032,2026-02-10,Monday,Evening (5PM-9PM),Gymnasium,Keys,Red,Red dorm room key with keychain,1,8.8,145,0
+LF-1033,2026-05-31,Wednesday,Afternoon (12PM-5PM),Main Library,Tumbler/Bottle,Black,Black clear plastic sports water bottle,0,5.1,596,1
+LF-1034,2026-06-04,Thursday,Evening (5PM-9PM),Main Library,ID/Wallet,Silver,Silver student university id card with lanyard,1,4.6,984,1
+LF-1035,2026-03-19,Tuesday,Evening (5PM-9PM),Cafeteria,ID/Wallet,Gray,Gray student university id card with lanyard,1,33.5,1256,1
+LF-1036,2026-04-23,Saturday,Evening (5PM-9PM),Gymnasium,Clothing/Bag,White,White prescription eyeglasses in case,1,3.5,1745,0
+LF-1037,2026-02-12,Monday,Morning (7AM-12PM),Student Center,Umbrella,White,White foldable automatic umbrella,0,3.3,513,0
+LF-1038,2026-04-27,Tuesday,Morning (7AM-12PM),Student Center,Books/Notes,Red,Red binder with printed handouts,0,8.6,1124,1
+LF-1039,2026-05-31,Tuesday,Afternoon (12PM-5PM),Main Library,Tumbler/Bottle,Red,Red clear plastic sports water bottle,0,5.4,279,1
+LF-1040,2026-01-20,Monday,Evening (5PM-9PM),Admin Building,ID/Wallet,Black,Black coin pouch with transit card,1,7.6,1636,0
+LF-1041,2026-05-29,Tuesday,Morning (7AM-12PM),Science Hall,Umbrella,Red,Red foldable automatic umbrella,0,3.4,369,0
+LF-1042,2026-03-01,Friday,Afternoon (12PM-5PM),Main Library,ID/Wallet,White,White cardholder with library card,1,15.0,489,1
+LF-1043,2026-04-12,Monday,Morning (7AM-12PM),Gymnasium,Tumbler/Bottle,Green,Green hydroflask style bottle with stickers,0,26.7,262,0
+LF-1044,2026-03-23,Saturday,Morning (7AM-12PM),Main Library,Electronics,Red,Red wireless earbuds in charging case,0,49.5,6489,1
+LF-1045,2026-06-15,Thursday,Afternoon (12PM-5PM),Main Library,ID/Wallet,Green,Green cardholder with library card,1,13.1,1923,1
+LF-1046,2026-03-11,Tuesday,Evening (5PM-9PM),Student Center,Tumbler/Bottle,Red,Red insulated stainless steel tumbler,0,21.1,962,0
+LF-1047,2026-04-20,Tuesday,Evening (5PM-9PM),Gymnasium,Clothing/Bag,Green,Green black backpack with pencil case,0,6.6,1658,0
+LF-1048,2026-04-29,Monday,Morning (7AM-12PM),Gymnasium,Clothing/Bag,Blue,Blue black backpack with pencil case,0,0.9,342,1
+LF-1049,2026-05-06,Wednesday,Evening (5PM-9PM),Engineering Building,Clothing/Bag,Green,Green canvas tote bag,0,1.7,971,1
+LF-1050,2026-06-08,Tuesday,Afternoon (12PM-5PM),Main Library,Books/Notes,White,White textbook information systems,1,5.3,645,1
+LF-1051,2026-02-20,Saturday,Afternoon (12PM-5PM),Main Library,Books/Notes,Silver,Silver spiral notebook data structures,0,0.9,724,0
+LF-1052,2026-04-21,Tuesday,Afternoon (12PM-5PM),Student Center,Keys,Red,Red dorm room key with keychain,0,4.2,56,0
+LF-1053,2026-03-31,Tuesday,Afternoon (12PM-5PM),Engineering Building,Books/Notes,Green,Green textbook information systems,0,2.2,813,0
+LF-1054,2026-04-25,Monday,Morning (7AM-12PM),Student Center,Umbrella,White,White foldable automatic umbrella,0,7.3,295,0
+LF-1055,2026-04-26,Monday,Morning (7AM-12PM),Cafeteria,Tumbler/Bottle,White,White clear plastic sports water bottle,0,6.7,514,0
+LF-1056,2026-01-08,Monday,Afternoon (12PM-5PM),Main Library,Electronics,Gray,Gray wireless earbuds in charging case,1,0.6,4824,0
+LF-1057,2026-05-02,Saturday,Afternoon (12PM-5PM),Main Library,Clothing/Bag,Silver,Silver canvas tote bag,0,8.1,1968,1
+LF-1058,2026-01-14,Thursday,Afternoon (12PM-5PM),Cafeteria,ID/Wallet,Gray,Gray student university id card with lanyard,1,7.9,419,1
+LF-1059,2026-06-16,Friday,Afternoon (12PM-5PM),Engineering Building,ID/Wallet,Blue,Blue cardholder with library card,1,1.1,1736,1
+LF-1060,2026-03-05,Saturday,Morning (7AM-12PM),Student Center,Electronics,Red,Red scientific calculator casio,0,1.3,9067,0
+LF-1061,2026-04-03,Saturday,Evening (5PM-9PM),Gymnasium,Electronics,Red,Red iphone charger cable and adapter,1,1.6,14840,1
+LF-1062,2026-04-18,Wednesday,Afternoon (12PM-5PM),Cafeteria,Tumbler/Bottle,White,White hydroflask style bottle with stickers,0,8.8,864,1
+LF-1063,2026-02-11,Saturday,Afternoon (12PM-5PM),Engineering Building,Tumbler/Bottle,Silver,Silver clear plastic sports water bottle,0,2.9,1238,0
+LF-1064,2026-07-03,Monday,Afternoon (12PM-5PM),Cafeteria,Umbrella,Green,Green foldable automatic umbrella,1,8.0,267,0
+LF-1065,2026-03-19,Friday,Morning (7AM-12PM),Student Center,Books/Notes,Gray,Gray binder with printed handouts,0,9.4,893,0
+LF-1066,2026-05-17,Tuesday,Evening (5PM-9PM),Student Center,Keys,Green,Green car key fob and padlock key,0,15.1,220,0
+LF-1067,2026-03-02,Monday,Afternoon (12PM-5PM),Science Hall,Clothing/Bag,Red,Red canvas tote bag,0,0.9,1945,1
+LF-1068,2026-04-04,Wednesday,Evening (5PM-9PM),Student Center,Keys,Gray,Gray set of 3 brass keys on ring,0,0.8,340,1
+LF-1069,2026-01-29,Tuesday,Evening (5PM-9PM),Science Hall,ID/Wallet,Silver,Silver coin pouch with transit card,1,8.5,739,1
+LF-1070,2026-04-18,Monday,Morning (7AM-12PM),Student Center,Keys,Black,Black set of 3 brass keys on ring,0,2.5,197,1
+LF-1071,2026-04-29,Saturday,Morning (7AM-12PM),Engineering Building,Electronics,Gray,Gray wireless earbuds in charging case,0,10.2,12081,1
+LF-1072,2026-04-24,Thursday,Afternoon (12PM-5PM),Student Center,ID/Wallet,Black,Black leather bi-fold wallet with cash,1,3.6,1046,1
+LF-1073,2026-04-10,Thursday,Evening (5PM-9PM),Engineering Building,Electronics,Blue,Blue flash drive 64gb,0,3.6,13100,1
+LF-1074,2026-04-26,Thursday,Evening (5PM-9PM),Admin Building,Keys,Red,Red set of 3 brass keys on ring,0,1.9,210,0
+LF-1075,2026-05-21,Tuesday,Afternoon (12PM-5PM),Main Library,Tumbler/Bottle,Black,Black insulated stainless steel tumbler,0,3.0,906,1
+LF-1076,2026-01-29,Thursday,Evening (5PM-9PM),Student Center,Umbrella,Blue,Blue foldable automatic umbrella,0,1.4,208,0
+LF-1077,2026-06-19,Thursday,Evening (5PM-9PM),Main Library,Electronics,Blue,Blue iphone charger cable and adapter,0,1.6,12490,0
+LF-1078,2026-05-22,Thursday,Afternoon (12PM-5PM),Main Library,ID/Wallet,Gray,Gray cardholder with library card,1,1.2,126,1
+LF-1079,2026-06-02,Thursday,Morning (7AM-12PM),Science Hall,ID/Wallet,Green,Green coin pouch with transit card,1,4.9,229,1
+LF-1080,2026-06-01,Wednesday,Evening (5PM-9PM),Gymnasium,Tumbler/Bottle,Gray,Gray hydroflask style bottle with stickers,0,18.4,863,0
+LF-1081,2026-06-24,Wednesday,Evening (5PM-9PM),Main Library,Books/Notes,White,White textbook information systems,1,6.4,395,1
+LF-1082,2026-02-22,Wednesday,Evening (5PM-9PM),Engineering Building,Electronics,Silver,Silver flash drive 64gb,1,0.5,10150,1
+LF-1083,2026-04-03,Thursday,Afternoon (12PM-5PM),Main Library,Clothing/Bag,Green,Green canvas tote bag,0,9.0,1523,1
+LF-1084,2026-03-24,Monday,Afternoon (12PM-5PM),Engineering Building,Tumbler/Bottle,White,White hydroflask style bottle with stickers,0,0.8,600,1
+LF-1085,2026-01-21,Tuesday,Evening (5PM-9PM),Cafeteria,ID/Wallet,Silver,Silver coin pouch with transit card,1,17.8,1346,0
+LF-1086,2026-05-25,Friday,Afternoon (12PM-5PM),Cafeteria,Tumbler/Bottle,Blue,Blue insulated stainless steel tumbler,0,5.0,563,0
+LF-1087,2026-03-07,Thursday,Afternoon (12PM-5PM),Engineering Building,Books/Notes,Green,Green spiral notebook data structures,0,4.2,1162,0
+LF-1088,2026-03-13,Monday,Evening (5PM-9PM),Student Center,Electronics,Blue,Blue wireless earbuds in charging case,1,3.0,4935,1
+LF-1089,2026-05-08,Friday,Afternoon (12PM-5PM),Cafeteria,Tumbler/Bottle,Green,Green clear plastic sports water bottle,1,1.2,1163,1
+LF-1090,2026-01-07,Wednesday,Afternoon (12PM-5PM),Student Center,Clothing/Bag,Green,Green prescription eyeglasses in case,0,1.6,1236,1
+LF-1091,2026-01-17,Monday,Evening (5PM-9PM),Gymnasium,Keys,Black,Black car key fob and padlock key,0,32.2,111,0
+LF-1092,2026-02-13,Saturday,Afternoon (12PM-5PM),Main Library,Tumbler/Bottle,White,White insulated stainless steel tumbler,1,13.1,1187,1
+LF-1093,2026-02-13,Tuesday,Evening (5PM-9PM),Science Hall,Tumbler/Bottle,Red,Red insulated stainless steel tumbler,0,2.3,1113,0
+LF-1094,2026-03-04,Wednesday,Morning (7AM-12PM),Science Hall,Keys,Blue,Blue set of 3 brass keys on ring,0,7.0,217,0
+LF-1095,2026-02-04,Friday,Morning (7AM-12PM),Main Library,ID/Wallet,Blue,Blue coin pouch with transit card,1,1.2,521,1
+LF-1096,2026-04-18,Saturday,Afternoon (12PM-5PM),Gymnasium,Electronics,Gray,Gray black powerbank 10000mah,1,10.7,9280,1
+LF-1097,2026-01-26,Wednesday,Afternoon (12PM-5PM),Main Library,Tumbler/Bottle,Green,Green hydroflask style bottle with stickers,1,0.6,1193,1
+LF-1098,2026-06-17,Thursday,Afternoon (12PM-5PM),Science Hall,Umbrella,Silver,Silver large golf umbrella,1,9.3,171,0
+LF-1099,2026-05-25,Thursday,Morning (7AM-12PM),Engineering Building,Umbrella,Gray,Gray large golf umbrella,1,10.8,207,1
+LF-1100,2026-04-15,Wednesday,Evening (5PM-9PM),Gymnasium,Tumbler/Bottle,Red,Red hydroflask style bottle with stickers,0,9.4,1048,0
+LF-1101,2026-01-19,Monday,Evening (5PM-9PM),Engineering Building,Keys,White,White car key fob and padlock key,0,3.7,330,1
+LF-1102,2026-03-05,Monday,Afternoon (12PM-5PM),Student Center,Tumbler/Bottle,Black,Black insulated stainless steel tumbler,1,1.5,398,1
+LF-1103,2026-05-14,Monday,Afternoon (12PM-5PM),Admin Building,Umbrella,Green,Green large golf umbrella,1,1.3,315,1
+LF-1104,2026-04-16,Friday,Afternoon (12PM-5PM),Cafeteria,ID/Wallet,Blue,Blue leather bi-fold wallet with cash,1,7.3,1489,0
+LF-1105,2026-04-11,Wednesday,Afternoon (12PM-5PM),Science Hall,Tumbler/Bottle,Black,Black insulated stainless steel tumbler,1,26.4,791,0
+LF-1106,2026-05-27,Friday,Morning (7AM-12PM),Engineering Building,Electronics,Green,Green flash drive 64gb,1,1.0,1417,1
+LF-1107,2026-07-01,Wednesday,Morning (7AM-12PM),Main Library,Electronics,White,White flash drive 64gb,0,0.7,7417,0
+LF-1108,2026-01-18,Wednesday,Afternoon (12PM-5PM),Engineering Building,Umbrella,Gray,Gray large golf umbrella,1,14.0,559,1
+LF-1109,2026-05-30,Friday,Morning (7AM-12PM),Main Library,Electronics,Black,Black flash drive 64gb,0,2.0,4138,1
+LF-1110,2026-06-12,Wednesday,Afternoon (12PM-5PM),Cafeteria,ID/Wallet,Silver,Silver cardholder with library card,1,1.0,134,1
+LF-1111,2026-03-24,Thursday,Morning (7AM-12PM),Student Center,Umbrella,Red,Red compact travel umbrella,0,26.9,245,0
+LF-1112,2026-04-01,Tuesday,Evening (5PM-9PM),Science Hall,Keys,Silver,Silver car key fob and padlock key,0,15.1,448,0
+LF-1113,2026-03-15,Tuesday,Afternoon (12PM-5PM),Engineering Building,Keys,Gray,Gray car key fob and padlock key,0,0.9,280,0
+LF-1114,2026-04-07,Wednesday,Afternoon (12PM-5PM),Cafeteria,ID/Wallet,White,White leather bi-fold wallet with cash,1,0.6,1547,1
+LF-1115,2026-06-09,Monday,Morning (7AM-12PM),Student Center,Keys,White,White dorm room key with keychain,1,6.3,253,1
+LF-1116,2026-03-04,Thursday,Afternoon (12PM-5PM),Gymnasium,Tumbler/Bottle,Blue,Blue hydroflask style bottle with stickers,0,1.3,481,0
+LF-1117,2026-03-29,Saturday,Evening (5PM-9PM),Student Center,Electronics,Red,Red iphone charger cable and adapter,1,26.4,1739,1
+LF-1118,2026-03-31,Tuesday,Morning (7AM-12PM),Main Library,Electronics,Blue,Blue wireless earbuds in charging case,0,1.6,10056,0
+LF-1119,2026-02-06,Wednesday,Evening (5PM-9PM),Main Library,Tumbler/Bottle,Blue,Blue insulated stainless steel tumbler,1,2.2,502,1
+LF-1120,2026-04-12,Friday,Afternoon (12PM-5PM),Engineering Building,Clothing/Bag,White,White zip-up hoodie jacket,0,3.1,788,1
+LF-1121,2026-05-31,Wednesday,Afternoon (12PM-5PM),Student Center,Keys,Green,Green dorm room key with keychain,0,13.1,192,0
+LF-1122,2026-01-07,Monday,Morning (7AM-12PM),Student Center,Electronics,Black,Black black powerbank 10000mah,0,0.6,12030,1
+LF-1123,2026-06-29,Thursday,Afternoon (12PM-5PM),Engineering Building,ID/Wallet,White,White cardholder with library card,1,10.6,111,1
+LF-1124,2026-01-19,Thursday,Afternoon (12PM-5PM),Engineering Building,Keys,Silver,Silver set of 3 brass keys on ring,0,10.9,330,0
+LF-1125,2026-05-30,Saturday,Morning (7AM-12PM),Main Library,Tumbler/Bottle,White,White insulated stainless steel tumbler,0,4.9,950,0
+LF-1126,2026-02-09,Monday,Afternoon (12PM-5PM),Student Center,Books/Notes,Green,Green binder with printed handouts,1,7.4,1058,1
+LF-1127,2026-05-06,Saturday,Evening (5PM-9PM),Student Center,Keys,Black,Black car key fob and padlock key,0,5.0,269,0
+LF-1128,2026-03-14,Tuesday,Morning (7AM-12PM),Student Center,ID/Wallet,Silver,Silver cardholder with library card,1,9.6,763,1
+LF-1129,2026-06-06,Friday,Evening (5PM-9PM),Main Library,Umbrella,Black,Black compact travel umbrella,1,2.7,160,1
+LF-1130,2026-02-15,Friday,Evening (5PM-9PM),Admin Building,Tumbler/Bottle,Blue,Blue clear plastic sports water bottle,0,3.9,658,0
+LF-1131,2026-01-31,Thursday,Afternoon (12PM-5PM),Science Hall,Books/Notes,White,White textbook information systems,0,1.8,660,0
+LF-1132,2026-02-03,Wednesday,Afternoon (12PM-5PM),Engineering Building,Keys,Green,Green dorm room key with keychain,1,4.2,151,0
+LF-1133,2026-01-16,Thursday,Afternoon (12PM-5PM),Student Center,Keys,White,White set of 3 brass keys on ring,1,7.5,207,1
+LF-1134,2026-06-03,Saturday,Evening (5PM-9PM),Student Center,Umbrella,White,White compact travel umbrella,1,22.4,513,1
+LF-1135,2026-03-20,Thursday,Morning (7AM-12PM),Main Library,Books/Notes,Green,Green spiral notebook data structures,1,0.9,460,1
+LF-1136,2026-03-27,Tuesday,Evening (5PM-9PM),Gymnasium,ID/Wallet,Gray,Gray coin pouch with transit card,1,1.6,242,1
+LF-1137,2026-01-24,Saturday,Afternoon (12PM-5PM),Engineering Building,Keys,Green,Green set of 3 brass keys on ring,0,9.9,396,1
+LF-1138,2026-07-03,Tuesday,Morning (7AM-12PM),Engineering Building,ID/Wallet,Black,Black coin pouch with transit card,1,4.4,263,0
+LF-1139,2026-05-25,Monday,Afternoon (12PM-5PM),Engineering Building,Electronics,White,White wireless earbuds in charging case,0,0.9,7637,1
+LF-1140,2026-01-14,Friday,Afternoon (12PM-5PM),Science Hall,Umbrella,Red,Red large golf umbrella,0,0.5,209,0
+LF-1141,2026-01-08,Monday,Evening (5PM-9PM),Main Library,Tumbler/Bottle,Gray,Gray clear plastic sports water bottle,1,1.4,389,1
+LF-1142,2026-03-31,Thursday,Morning (7AM-12PM),Engineering Building,Electronics,Red,Red black powerbank 10000mah,1,6.9,5017,1
+LF-1143,2026-03-27,Saturday,Afternoon (12PM-5PM),Admin Building,Clothing/Bag,Silver,Silver prescription eyeglasses in case,0,9.9,2309,1
+LF-1144,2026-03-27,Monday,Afternoon (12PM-5PM),Main Library,Electronics,Red,Red wireless earbuds in charging case,0,4.7,6387,1
+LF-1145,2026-05-14,Thursday,Morning (7AM-12PM),Student Center,Electronics,White,White scientific calculator casio,0,9.7,11136,0
+LF-1146,2026-04-01,Tuesday,Morning (7AM-12PM),Student Center,Books/Notes,Blue,Blue textbook information systems,1,14.4,901,0
+LF-1147,2026-03-03,Thursday,Morning (7AM-12PM),Engineering Building,Tumbler/Bottle,Black,Black insulated stainless steel tumbler,0,0.8,286,0
+LF-1148,2026-03-09,Thursday,Evening (5PM-9PM),Student Center,Umbrella,Gray,Gray compact travel umbrella,0,9.7,410,0
+LF-1149,2026-04-28,Monday,Morning (7AM-12PM),Student Center,Clothing/Bag,Black,Black zip-up hoodie jacket,0,1.9,677,0
+LF-1150,2026-05-30,Tuesday,Evening (5PM-9PM),Student Center,Umbrella,Green,Green compact travel umbrella,0,15.7,375,1
+LF-1151,2026-05-03,Thursday,Afternoon (12PM-5PM),Main Library,ID/Wallet,Blue,Blue coin pouch with transit card,1,6.2,513,1
+LF-1152,2026-03-31,Friday,Afternoon (12PM-5PM),Gymnasium,ID/Wallet,White,White leather bi-fold wallet with cash,1,2.0,401,1
+LF-1153,2026-06-18,Friday,Afternoon (12PM-5PM),Cafeteria,ID/Wallet,Blue,Blue leather bi-fold wallet with cash,1,1.2,562,1
+LF-1154,2026-01-07,Saturday,Evening (5PM-9PM),Engineering Building,Tumbler/Bottle,Silver,Silver clear plastic sports water bottle,1,1.1,1351,1
+LF-1155,2026-06-17,Tuesday,Afternoon (12PM-5PM),Admin Building,Tumbler/Bottle,Silver,Silver insulated stainless steel tumbler,0,8.6,1122,0
+LF-1156,2026-04-25,Monday,Morning (7AM-12PM),Main Library,Books/Notes,Green,Green textbook information systems,1,19.5,1114,1
+LF-1157,2026-06-26,Saturday,Afternoon (12PM-5PM),Student Center,Umbrella,Silver,Silver compact travel umbrella,1,7.0,351,1
+LF-1158,2026-05-31,Saturday,Afternoon (12PM-5PM),Main Library,Tumbler/Bottle,Silver,Silver insulated stainless steel tumbler,1,5.7,1099,1
+LF-1159,2026-04-08,Saturday,Afternoon (12PM-5PM),Main Library,Books/Notes,Silver,Silver textbook information systems,1,2.9,1026,1
+LF-1160,2026-01-08,Tuesday,Morning (7AM-12PM),Student Center,Clothing/Bag,Gray,Gray black backpack with pencil case,1,6.0,2136,1
+LF-1161,2026-04-27,Saturday,Evening (5PM-9PM),Student Center,Clothing/Bag,Gray,Gray prescription eyeglasses in case,0,3.4,2094,1
+LF-1162,2026-02-22,Saturday,Morning (7AM-12PM),Engineering Building,Keys,Black,Black dorm room key with keychain,0,9.7,118,0
+LF-1163,2026-04-22,Tuesday,Afternoon (12PM-5PM),Student Center,Books/Notes,Red,Red spiral notebook data structures,1,14.6,711,1
+LF-1164,2026-03-25,Thursday,Afternoon (12PM-5PM),Main Library,Books/Notes,White,White binder with printed handouts,1,0.9,262,1
+LF-1165,2026-07-01,Monday,Afternoon (12PM-5PM),Student Center,Clothing/Bag,White,White black backpack with pencil case,1,1.5,1764,1
+LF-1166,2026-01-25,Tuesday,Afternoon (12PM-5PM),Student Center,Clothing/Bag,Silver,Silver canvas tote bag,0,5.4,1636,0
+LF-1167,2026-03-16,Monday,Morning (7AM-12PM),Main Library,Tumbler/Bottle,Silver,Silver insulated stainless steel tumbler,0,18.1,624,1
+LF-1168,2026-01-26,Friday,Evening (5PM-9PM),Cafeteria,Tumbler/Bottle,Blue,Blue insulated stainless steel tumbler,0,5.2,376,1
+LF-1169,2026-02-05,Wednesday,Afternoon (12PM-5PM),Gymnasium,Umbrella,White,White compact travel umbrella,0,2.6,287,0
+LF-1170,2026-04-27,Saturday,Afternoon (12PM-5PM),Main Library,Electronics,Red,Red wireless earbuds in charging case,0,1.9,14914,0
+LF-1171,2026-03-19,Thursday,Afternoon (12PM-5PM),Main Library,Electronics,Black,Black wireless earbuds in charging case,0,10.1,10506,1
+LF-1172,2026-05-14,Friday,Evening (5PM-9PM),Main Library,ID/Wallet,White,White cardholder with library card,1,2.7,658,1
+LF-1173,2026-04-15,Wednesday,Morning (7AM-12PM),Student Center,Tumbler/Bottle,Silver,Silver insulated stainless steel tumbler,1,25.1,1352,0
+LF-1174,2026-01-08,Saturday,Afternoon (12PM-5PM),Student Center,Keys,Silver,Silver set of 3 brass keys on ring,0,10.3,70,0
+LF-1175,2026-05-10,Wednesday,Evening (5PM-9PM),Admin Building,ID/Wallet,Gray,Gray leather bi-fold wallet with cash,1,1.3,1660,1
+LF-1176,2026-03-21,Thursday,Morning (7AM-12PM),Student Center,Tumbler/Bottle,White,White insulated stainless steel tumbler,1,15.5,1142,0
+LF-1177,2026-01-27,Thursday,Morning (7AM-12PM),Student Center,ID/Wallet,Blue,Blue cardholder with library card,1,1.1,1798,1
+LF-1178,2026-06-09,Friday,Morning (7AM-12PM),Engineering Building,Keys,Red,Red set of 3 brass keys on ring,0,23.7,467,1
+LF-1179,2026-05-01,Monday,Afternoon (12PM-5PM),Cafeteria,ID/Wallet,Gray,Gray leather bi-fold wallet with cash,1,2.5,1702,1
+LF-1180,2026-05-04,Thursday,Afternoon (12PM-5PM),Student Center,Umbrella,Red,Red large golf umbrella,1,10.4,359,1
+LF-1181,2026-06-03,Saturday,Morning (7AM-12PM),Student Center,Keys,Silver,Silver set of 3 brass keys on ring,0,10.2,319,0
+LF-1182,2026-01-23,Tuesday,Evening (5PM-9PM),Gymnasium,ID/Wallet,Silver,Silver cardholder with library card,1,10.3,272,1
+LF-1183,2026-03-13,Friday,Evening (5PM-9PM),Gymnasium,Electronics,Red,Red black powerbank 10000mah,1,2.2,11059,1
+LF-1184,2026-02-23,Saturday,Afternoon (12PM-5PM),Gymnasium,Clothing/Bag,Black,Black canvas tote bag,0,6.4,1358,0
+LF-1185,2026-06-28,Thursday,Morning (7AM-12PM),Engineering Building,Books/Notes,White,White textbook information systems,0,1.2,579,0
+LF-1186,2026-02-01,Monday,Afternoon (12PM-5PM),Main Library,Keys,Silver,Silver car key fob and padlock key,0,4.0,181,0
+LF-1187,2026-01-10,Thursday,Evening (5PM-9PM),Main Library,Books/Notes,Blue,Blue binder with printed handouts,1,4.3,313,1
+LF-1188,2026-04-27,Monday,Afternoon (12PM-5PM),Main Library,Electronics,Black,Black scientific calculator casio,0,4.4,14235,0
+LF-1189,2026-03-04,Tuesday,Morning (7AM-12PM),Main Library,Electronics,Gray,Gray iphone charger cable and adapter,0,5.6,13105,0
+LF-1190,2026-04-23,Friday,Evening (5PM-9PM),Engineering Building,Electronics,Silver,Silver flash drive 64gb,1,4.1,10866,0
+LF-1191,2026-05-30,Tuesday,Morning (7AM-12PM),Engineering Building,Electronics,Gray,Gray iphone charger cable and adapter,0,8.2,13646,0
+LF-1192,2026-02-02,Tuesday,Afternoon (12PM-5PM),Main Library,ID/Wallet,White,White student university id card with lanyard,1,1.3,1035,1
+LF-1193,2026-06-19,Tuesday,Afternoon (12PM-5PM),Cafeteria,Tumbler/Bottle,Green,Green insulated stainless steel tumbler,0,15.2,970,0
+LF-1194,2026-06-05,Monday,Evening (5PM-9PM),Gymnasium,Clothing/Bag,Green,Green canvas tote bag,0,4.1,522,0
+LF-1195,2026-04-18,Tuesday,Afternoon (12PM-5PM),Cafeteria,Books/Notes,Red,Red spiral notebook data structures,0,2.4,294,0
+LF-1196,2026-02-20,Monday,Evening (5PM-9PM),Science Hall,ID/Wallet,Green,Green coin pouch with transit card,1,7.8,778,1
+LF-1197,2026-04-30,Thursday,Afternoon (12PM-5PM),Main Library,Electronics,Silver,Silver wireless earbuds in charging case,0,0.9,12913,1
+LF-1198,2026-04-21,Thursday,Morning (7AM-12PM),Engineering Building,Keys,Black,Black set of 3 brass keys on ring,1,4.5,94,1
+LF-1199,2026-05-08,Tuesday,Evening (5PM-9PM),Student Center,ID/Wallet,Green,Green leather bi-fold wallet with cash,1,9.0,344,1
+LF-1200,2026-06-18,Thursday,Afternoon (12PM-5PM),Student Center,Clothing/Bag,Blue,Blue canvas tote bag,0,25.3,1601,0
+LF-1201,2026-02-17,Friday,Afternoon (12PM-5PM),Student Center,Books/Notes,Green,Green spiral notebook data structures,1,11.4,861,1
+LF-1202,2026-01-23,Friday,Morning (7AM-12PM),Gymnasium,Tumbler/Bottle,Silver,Silver insulated stainless steel tumbler,1,10.7,708,0
+LF-1203,2026-06-02,Monday,Morning (7AM-12PM),Main Library,ID/Wallet,White,White student university id card with lanyard,1,5.2,163,1
+LF-1204,2026-04-16,Thursday,Morning (7AM-12PM),Cafeteria,Tumbler/Bottle,Black,Black insulated stainless steel tumbler,0,17.8,865,0
+LF-1205,2026-01-08,Wednesday,Evening (5PM-9PM),Engineering Building,Keys,Silver,Silver dorm room key with keychain,0,3.2,141,0
+LF-1206,2026-02-04,Thursday,Evening (5PM-9PM),Gymnasium,Tumbler/Bottle,White,White insulated stainless steel tumbler,0,11.8,346,0
+LF-1207,2026-02-20,Saturday,Evening (5PM-9PM),Cafeteria,Umbrella,Silver,Silver large golf umbrella,0,5.0,353,0
+LF-1208,2026-05-20,Monday,Afternoon (12PM-5PM),Admin Building,ID/Wallet,Gray,Gray student university id card with lanyard,1,0.5,1188,1
+LF-1209,2026-01-07,Thursday,Afternoon (12PM-5PM),Cafeteria,Umbrella,Silver,Silver compact travel umbrella,0,1.1,533,1
+LF-1210,2026-04-25,Tuesday,Morning (7AM-12PM),Engineering Building,Books/Notes,White,White spiral notebook data structures,0,4.9,474,0
+LF-1211,2026-01-23,Saturday,Afternoon (12PM-5PM),Main Library,Books/Notes,Green,Green binder with printed handouts,1,0.6,536,1
+LF-1212,2026-03-24,Monday,Evening (5PM-9PM),Engineering Building,Keys,Gray,Gray set of 3 brass keys on ring,0,4.1,227,1
+LF-1213,2026-02-22,Wednesday,Morning (7AM-12PM),Engineering Building,Clothing/Bag,Gray,Gray prescription eyeglasses in case,0,3.6,1398,1
+LF-1214,2026-06-09,Tuesday,Morning (7AM-12PM),Student Center,Clothing/Bag,White,White canvas tote bag,1,2.4,1188,1
+LF-1215,2026-05-29,Wednesday,Afternoon (12PM-5PM),Main Library,ID/Wallet,Blue,Blue leather bi-fold wallet with cash,1,2.8,240,1
+LF-1216,2026-06-28,Wednesday,Afternoon (12PM-5PM),Cafeteria,Tumbler/Bottle,Black,Black hydroflask style bottle with stickers,0,0.5,434,0
+LF-1217,2026-05-30,Thursday,Morning (7AM-12PM),Science Hall,Electronics,Silver,Silver flash drive 64gb,0,45.7,13700,0
+LF-1218,2026-04-14,Thursday,Morning (7AM-12PM),Engineering Building,Tumbler/Bottle,Gray,Gray hydroflask style bottle with stickers,0,3.7,230,0
+LF-1219,2026-03-02,Thursday,Afternoon (12PM-5PM),Cafeteria,Tumbler/Bottle,Blue,Blue clear plastic sports water bottle,0,22.5,739,0
+LF-1220,2026-01-21,Friday,Afternoon (12PM-5PM),Gymnasium,Keys,Blue,Blue dorm room key with keychain,1,3.4,458,1
+LF-1221,2026-01-31,Wednesday,Morning (7AM-12PM),Science Hall,Umbrella,Black,Black large golf umbrella,0,4.9,305,1
+LF-1222,2026-02-16,Saturday,Evening (5PM-9PM),Engineering Building,ID/Wallet,Black,Black cardholder with library card,1,1.3,1859,1
+LF-1223,2026-06-10,Wednesday,Evening (5PM-9PM),Cafeteria,Tumbler/Bottle,Black,Black insulated stainless steel tumbler,0,11.1,1268,1
+LF-1224,2026-04-04,Thursday,Afternoon (12PM-5PM),Main Library,Tumbler/Bottle,Blue,Blue insulated stainless steel tumbler,0,28.3,807,1
+LF-1225,2026-04-16,Tuesday,Afternoon (12PM-5PM),Main Library,Electronics,Silver,Silver wireless earbuds in charging case,0,1.5,4264,0
+LF-1226,2026-03-06,Monday,Morning (7AM-12PM),Student Center,Umbrella,Green,Green compact travel umbrella,1,1.5,397,1
+LF-1227,2026-06-14,Saturday,Morning (7AM-12PM),Science Hall,Keys,Green,Green car key fob and padlock key,0,9.1,477,1
+LF-1228,2026-01-22,Thursday,Afternoon (12PM-5PM),Main Library,Clothing/Bag,Red,Red black backpack with pencil case,0,1.8,1462,0
+LF-1229,2026-06-15,Saturday,Afternoon (12PM-5PM),Engineering Building,Clothing/Bag,Blue,Blue prescription eyeglasses in case,0,1.8,544,0
+LF-1230,2026-05-21,Thursday,Afternoon (12PM-5PM),Cafeteria,ID/Wallet,Gray,Gray cardholder with library card,1,2.1,1162,1
+LF-1231,2026-06-08,Thursday,Afternoon (12PM-5PM),Gymnasium,Keys,Blue,Blue car key fob and padlock key,0,0.8,481,1
+LF-1232,2026-06-01,Tuesday,Afternoon (12PM-5PM),Main Library,Tumbler/Bottle,Red,Red hydroflask style bottle with stickers,1,3.5,328,1
+LF-1233,2026-06-07,Wednesday,Evening (5PM-9PM),Cafeteria,Clothing/Bag,Blue,Blue zip-up hoodie jacket,0,9.8,2461,0
+LF-1234,2026-03-01,Tuesday,Evening (5PM-9PM),Science Hall,Umbrella,Silver,Silver compact travel umbrella,1,0.7,386,1
+LF-1235,2026-04-30,Wednesday,Afternoon (12PM-5PM),Engineering Building,Tumbler/Bottle,Silver,Silver hydroflask style bottle with stickers,1,3.9,353,0
+LF-1236,2026-06-17,Saturday,Afternoon (12PM-5PM),Main Library,ID/Wallet,Red,Red student university id card with lanyard,1,6.6,935,1
+LF-1237,2026-06-22,Wednesday,Afternoon (12PM-5PM),Cafeteria,Umbrella,Blue,Blue foldable automatic umbrella,0,5.1,514,0
+LF-1238,2026-02-20,Friday,Afternoon (12PM-5PM),Main Library,ID/Wallet,Black,Black cardholder with library card,1,22.2,1738,1
+LF-1239,2026-05-10,Thursday,Afternoon (12PM-5PM),Main Library,ID/Wallet,Gray,Gray coin pouch with transit card,1,3.7,1466,1
+LF-1240,2026-01-13,Thursday,Afternoon (12PM-5PM),Student Center,Clothing/Bag,Gray,Gray zip-up hoodie jacket,1,9.1,2379,1
+LF-1241,2026-02-09,Monday,Afternoon (12PM-5PM),Main Library,Tumbler/Bottle,Red,Red insulated stainless steel tumbler,0,6.5,1068,0
+LF-1242,2026-01-10,Wednesday,Afternoon (12PM-5PM),Admin Building,Clothing/Bag,Green,Green canvas tote bag,0,7.6,2420,0
+LF-1243,2026-05-30,Monday,Morning (7AM-12PM),Cafeteria,ID/Wallet,Red,Red leather bi-fold wallet with cash,1,7.2,282,1
+LF-1244,2026-03-28,Saturday,Morning (7AM-12PM),Main Library,Books/Notes,Blue,Blue textbook information systems,0,11.6,1001,0
+LF-1245,2026-04-29,Saturday,Evening (5PM-9PM),Student Center,Books/Notes,White,White binder with printed handouts,0,8.0,551,0
+LF-1246,2026-05-29,Wednesday,Afternoon (12PM-5PM),Engineering Building,Clothing/Bag,Blue,Blue canvas tote bag,0,14.7,2224,0
+LF-1247,2026-06-20,Thursday,Morning (7AM-12PM),Science Hall,Books/Notes,Green,Green binder with printed handouts,0,2.2,118,1
+LF-1248,2026-03-07,Saturday,Afternoon (12PM-5PM),Science Hall,Books/Notes,Gray,Gray spiral notebook data structures,0,8.8,437,0
+LF-1249,2026-02-08,Saturday,Afternoon (12PM-5PM),Engineering Building,Electronics,Blue,Blue scientific calculator casio,1,3.6,2488,1
+LF-1250,2026-05-31,Saturday,Afternoon (12PM-5PM),Main Library,ID/Wallet,Blue,Blue cardholder with library card,1,6.1,318,1
+LF-1251,2026-03-04,Saturday,Afternoon (12PM-5PM),Engineering Building,Clothing/Bag,White,White canvas tote bag,1,20.6,1044,1
+LF-1252,2026-06-11,Wednesday,Morning (7AM-12PM),Engineering Building,Books/Notes,Blue,Blue spiral notebook data structures,0,6.2,990,0
+LF-1253,2026-03-19,Thursday,Morning (7AM-12PM),Cafeteria,Tumbler/Bottle,Gray,Gray clear plastic sports water bottle,1,4.1,1296,0
+LF-1254,2026-02-16,Wednesday,Morning (7AM-12PM),Main Library,ID/Wallet,White,White student university id card with lanyard,1,15.3,1394,1
+LF-1255,2026-02-16,Thursday,Afternoon (12PM-5PM),Engineering Building,ID/Wallet,White,White student university id card with lanyard,1,1.1,856,1
+LF-1256,2026-05-04,Wednesday,Afternoon (12PM-5PM),Main Library,Electronics,Green,Green flash drive 64gb,0,7.2,13125,0
+LF-1257,2026-03-30,Tuesday,Afternoon (12PM-5PM),Admin Building,Tumbler/Bottle,Black,Black insulated stainless steel tumbler,0,5.8,995,0
+LF-1258,2026-05-23,Wednesday,Evening (5PM-9PM),Student Center,ID/Wallet,Red,Red student university id card with lanyard,1,11.3,519,1
+LF-1259,2026-04-16,Friday,Afternoon (12PM-5PM),Engineering Building,Books/Notes,Silver,Silver spiral notebook data structures,0,16.2,1073,0
+LF-1260,2026-01-25,Tuesday,Morning (7AM-12PM),Main Library,Electronics,Red,Red black powerbank 10000mah,0,13.3,3168,0
+LF-1261,2026-03-06,Friday,Evening (5PM-9PM),Cafeteria,Electronics,Gray,Gray iphone charger cable and adapter,1,10.4,10263,1
+LF-1262,2026-04-01,Wednesday,Morning (7AM-12PM),Student Center,Tumbler/Bottle,Gray,Gray clear plastic sports water bottle,1,12.2,275,1
+LF-1263,2026-05-10,Friday,Morning (7AM-12PM),Main Library,Tumbler/Bottle,Black,Black clear plastic sports water bottle,0,12.4,819,0
+LF-1264,2026-05-10,Tuesday,Morning (7AM-12PM),Main Library,Books/Notes,Gray,Gray spiral notebook data structures,1,2.0,346,1
+LF-1265,2026-05-13,Monday,Morning (7AM-12PM),Admin Building,Tumbler/Bottle,Gray,Gray clear plastic sports water bottle,0,12.8,374,0
+LF-1266,2026-02-26,Monday,Morning (7AM-12PM),Engineering Building,Clothing/Bag,White,White zip-up hoodie jacket,1,3.0,1637,1
+LF-1267,2026-03-10,Wednesday,Evening (5PM-9PM),Cafeteria,Tumbler/Bottle,White,White insulated stainless steel tumbler,0,13.5,993,0
+LF-1268,2026-05-23,Wednesday,Morning (7AM-12PM),Student Center,Keys,Red,Red car key fob and padlock key,0,9.9,474,0
+LF-1269,2026-02-22,Wednesday,Evening (5PM-9PM),Main Library,ID/Wallet,Blue,Blue student university id card with lanyard,1,0.9,617,1
+LF-1270,2026-03-07,Thursday,Evening (5PM-9PM),Main Library,ID/Wallet,White,White cardholder with library card,1,5.4,422,1
+LF-1271,2026-03-06,Tuesday,Evening (5PM-9PM),Student Center,Umbrella,Gray,Gray large golf umbrella,0,0.6,405,0
+LF-1272,2026-05-11,Monday,Afternoon (12PM-5PM),Main Library,Electronics,Blue,Blue iphone charger cable and adapter,0,4.9,10545,0
+LF-1273,2026-01-15,Monday,Afternoon (12PM-5PM),Science Hall,Books/Notes,Gray,Gray binder with printed handouts,0,3.9,1037,0
+LF-1274,2026-05-30,Friday,Afternoon (12PM-5PM),Main Library,Electronics,Silver,Silver iphone charger cable and adapter,0,12.7,9341,0
+LF-1275,2026-01-26,Saturday,Afternoon (12PM-5PM),Admin Building,Electronics,Black,Black flash drive 64gb,1,17.3,11985,1
+LF-1276,2026-04-10,Saturday,Evening (5PM-9PM),Main Library,Books/Notes,Red,Red textbook information systems,0,8.8,674,0
+LF-1277,2026-03-20,Tuesday,Morning (7AM-12PM),Main Library,Tumbler/Bottle,Green,Green hydroflask style bottle with stickers,0,1.8,654,0
+LF-1278,2026-01-17,Wednesday,Evening (5PM-9PM),Gymnasium,Books/Notes,Red,Red binder with printed handouts,0,16.8,958,1
+LF-1279,2026-04-14,Wednesday,Afternoon (12PM-5PM),Main Library,Electronics,Green,Green black powerbank 10000mah,0,2.8,14115,0
+LF-1280,2026-06-06,Wednesday,Afternoon (12PM-5PM),Main Library,Books/Notes,Silver,Silver spiral notebook data structures,0,12.5,482,1
+LF-1281,2026-02-05,Saturday,Evening (5PM-9PM),Main Library,Tumbler/Bottle,Blue,Blue clear plastic sports water bottle,0,5.0,979,0
+LF-1282,2026-06-03,Saturday,Evening (5PM-9PM),Student Center,ID/Wallet,Blue,Blue leather bi-fold wallet with cash,1,1.2,376,1
+LF-1283,2026-01-16,Thursday,Afternoon (12PM-5PM),Main Library,Tumbler/Bottle,Green,Green insulated stainless steel tumbler,0,7.1,853,1
+LF-1284,2026-06-21,Saturday,Afternoon (12PM-5PM),Student Center,Umbrella,Silver,Silver compact travel umbrella,0,18.9,582,0
+LF-1285,2026-06-29,Tuesday,Morning (7AM-12PM),Engineering Building,Umbrella,Green,Green compact travel umbrella,0,6.2,467,0
+LF-1286,2026-04-24,Monday,Evening (5PM-9PM),Student Center,Clothing/Bag,Silver,Silver zip-up hoodie jacket,1,2.0,1530,0
+LF-1287,2026-02-23,Thursday,Morning (7AM-12PM),Student Center,Clothing/Bag,Black,Black black backpack with pencil case,0,13.8,2125,0
+LF-1288,2026-04-07,Friday,Morning (7AM-12PM),Main Library,Electronics,Red,Red wireless earbuds in charging case,0,9.0,14619,0
+LF-1289,2026-01-26,Monday,Afternoon (12PM-5PM),Main Library,Electronics,Red,Red wireless earbuds in charging case,0,0.9,2648,1
+LF-1290,2026-04-20,Thursday,Evening (5PM-9PM),Student Center,Clothing/Bag,Green,Green prescription eyeglasses in case,0,1.4,1290,1
+LF-1291,2026-06-20,Saturday,Morning (7AM-12PM),Student Center,ID/Wallet,White,White leather bi-fold wallet with cash,1,3.1,1494,1
+LF-1292,2026-05-28,Wednesday,Afternoon (12PM-5PM),Engineering Building,Electronics,White,White wireless earbuds in charging case,0,8.6,946,0
+LF-1293,2026-02-27,Monday,Evening (5PM-9PM),Student Center,Umbrella,Green,Green compact travel umbrella,0,13.7,226,0
+LF-1294,2026-06-19,Wednesday,Afternoon (12PM-5PM),Main Library,Tumbler/Bottle,Green,Green insulated stainless steel tumbler,1,12.1,1460,1
+LF-1295,2026-02-25,Saturday,Morning (7AM-12PM),Admin Building,Keys,Green,Green dorm room key with keychain,1,17.3,336,1
+LF-1296,2026-03-26,Tuesday,Afternoon (12PM-5PM),Cafeteria,ID/Wallet,Red,Red student university id card with lanyard,1,2.2,487,1
+LF-1297,2026-06-09,Monday,Afternoon (12PM-5PM),Main Library,Tumbler/Bottle,Blue,Blue hydroflask style bottle with stickers,1,18.3,527,1
+LF-1298,2026-06-02,Tuesday,Afternoon (12PM-5PM),Cafeteria,ID/Wallet,Gray,Gray student university id card with lanyard,1,6.0,112,1
+LF-1299,2026-02-17,Monday,Morning (7AM-12PM),Main Library,Tumbler/Bottle,Red,Red hydroflask style bottle with stickers,0,4.7,1125,0
+LF-1300,2026-06-24,Thursday,Morning (7AM-12PM),Main Library,ID/Wallet,Black,Black leather bi-fold wallet with cash,1,9.4,1052,1
+LF-1301,2026-02-27,Friday,Afternoon (12PM-5PM),Cafeteria,ID/Wallet,White,White cardholder with library card,1,11.3,489,0
+LF-1302,2026-05-03,Monday,Afternoon (12PM-5PM),Main Library,ID/Wallet,White,White student university id card with lanyard,1,20.0,203,1
+LF-1303,2026-04-18,Tuesday,Afternoon (12PM-5PM),Engineering Building,Umbrella,Black,Black compact travel umbrella,1,20.3,254,1
+LF-1304,2026-05-28,Tuesday,Morning (7AM-12PM),Student Center,Umbrella,Blue,Blue foldable automatic umbrella,0,5.2,357,1
+LF-1305,2026-04-18,Friday,Afternoon (12PM-5PM),Cafeteria,ID/Wallet,Black,Black student university id card with lanyard,1,15.2,1373,1
+LF-1306,2026-05-16,Wednesday,Morning (7AM-12PM),Engineering Building,Tumbler/Bottle,Blue,Blue hydroflask style bottle with stickers,0,9.7,304,0
+LF-1307,2026-04-30,Saturday,Morning (7AM-12PM),Student Center,Clothing/Bag,Black,Black zip-up hoodie jacket,0,17.4,1792,0
+LF-1308,2026-02-20,Tuesday,Afternoon (12PM-5PM),Student Center,Clothing/Bag,Green,Green prescription eyeglasses in case,0,3.9,1174,1
+LF-1309,2026-01-09,Wednesday,Morning (7AM-12PM),Main Library,Tumbler/Bottle,Green,Green hydroflask style bottle with stickers,0,7.7,337,0
+LF-1310,2026-03-21,Wednesday,Afternoon (12PM-5PM),Main Library,Electronics,White,White flash drive 64gb,0,2.0,14382,1
+LF-1311,2026-05-13,Friday,Evening (5PM-9PM),Gymnasium,Keys,White,White set of 3 brass keys on ring,0,25.2,296,1
+LF-1312,2026-06-28,Monday,Evening (5PM-9PM),Student Center,Books/Notes,Black,Black textbook information systems,1,7.5,777,0
+LF-1313,2026-06-16,Saturday,Morning (7AM-12PM),Main Library,Tumbler/Bottle,Black,Black clear plastic sports water bottle,0,15.1,1462,0
+LF-1314,2026-01-18,Monday,Morning (7AM-12PM),Main Library,Tumbler/Bottle,Blue,Blue clear plastic sports water bottle,1,4.4,909,1
+LF-1315,2026-03-06,Wednesday,Afternoon (12PM-5PM),Gymnasium,ID/Wallet,Gray,Gray leather bi-fold wallet with cash,1,17.2,518,0
+LF-1316,2026-05-28,Tuesday,Evening (5PM-9PM),Student Center,Clothing/Bag,Black,Black black backpack with pencil case,0,8.8,2345,1
+LF-1317,2026-03-16,Friday,Morning (7AM-12PM),Main Library,ID/Wallet,Blue,Blue leather bi-fold wallet with cash,1,5.4,235,1
+LF-1318,2026-06-04,Tuesday,Evening (5PM-9PM),Science Hall,Tumbler/Bottle,White,White clear plastic sports water bottle,0,3.6,857,0
+LF-1319,2026-04-26,Saturday,Evening (5PM-9PM),Gymnasium,Tumbler/Bottle,Red,Red clear plastic sports water bottle,0,15.3,1369,0
+LF-1320,2026-02-08,Tuesday,Evening (5PM-9PM),Science Hall,Clothing/Bag,Silver,Silver canvas tote bag,0,7.7,1025,0
+LF-1321,2026-03-18,Wednesday,Afternoon (12PM-5PM),Science Hall,Umbrella,White,White compact travel umbrella,0,0.7,419,1
+LF-1322,2026-06-22,Thursday,Morning (7AM-12PM),Main Library,Tumbler/Bottle,Gray,Gray hydroflask style bottle with stickers,0,1.5,694,1
+LF-1323,2026-02-27,Tuesday,Afternoon (12PM-5PM),Main Library,Electronics,Silver,Silver scientific calculator casio,1,11.1,7881,1
+LF-1324,2026-03-21,Wednesday,Morning (7AM-12PM),Main Library,ID/Wallet,White,White cardholder with library card,1,8.4,361,1
+LF-1325,2026-02-16,Saturday,Evening (5PM-9PM),Student Center,Umbrella,Blue,Blue large golf umbrella,1,5.1,340,1
+LF-1326,2026-01-18,Friday,Afternoon (12PM-5PM),Gymnasium,ID/Wallet,White,White student university id card with lanyard,1,1.1,895,1
+LF-1327,2026-02-02,Friday,Afternoon (12PM-5PM),Cafeteria,Electronics,White,White wireless earbuds in charging case,0,3.5,12705,0
+LF-1328,2026-04-14,Saturday,Afternoon (12PM-5PM),Main Library,ID/Wallet,Blue,Blue cardholder with library card,1,0.9,1153,0
+LF-1329,2026-01-09,Thursday,Evening (5PM-9PM),Science Hall,Umbrella,Black,Black compact travel umbrella,1,3.7,297,1
+LF-1330,2026-06-12,Tuesday,Afternoon (12PM-5PM),Main Library,Umbrella,Red,Red compact travel umbrella,1,1.0,244,1
+LF-1331,2026-02-19,Wednesday,Evening (5PM-9PM),Cafeteria,Tumbler/Bottle,Gray,Gray insulated stainless steel tumbler,0,6.3,329,0
+LF-1332,2026-02-20,Wednesday,Afternoon (12PM-5PM),Main Library,ID/Wallet,Gray,Gray student university id card with lanyard,1,1.1,1533,1
+LF-1333,2026-02-03,Thursday,Afternoon (12PM-5PM),Main Library,Books/Notes,Red,Red textbook information systems,1,2.5,111,1
+LF-1334,2026-04-21,Friday,Morning (7AM-12PM),Student Center,Umbrella,Blue,Blue foldable automatic umbrella,0,2.1,452,0
+LF-1335,2026-03-05,Monday,Morning (7AM-12PM),Main Library,Clothing/Bag,Blue,Blue black backpack with pencil case,0,1.3,2011,1
+LF-1336,2026-04-24,Saturday,Afternoon (12PM-5PM),Cafeteria,Umbrella,Silver,Silver foldable automatic umbrella,0,10.3,250,0
+LF-1337,2026-04-10,Tuesday,Afternoon (12PM-5PM),Main Library,Tumbler/Bottle,Red,Red clear plastic sports water bottle,1,11.9,1245,1
+LF-1338,2026-04-01,Wednesday,Evening (5PM-9PM),Cafeteria,Umbrella,Gray,Gray foldable automatic umbrella,1,2.4,253,0
+LF-1339,2026-03-24,Thursday,Afternoon (12PM-5PM),Engineering Building,Clothing/Bag,Black,Black canvas tote bag,0,15.5,915,0
+LF-1340,2026-03-15,Wednesday,Evening (5PM-9PM),Science Hall,Books/Notes,Black,Black binder with printed handouts,0,1.5,350,0
+LF-1341,2026-04-02,Friday,Evening (5PM-9PM),Gymnasium,Tumbler/Bottle,Red,Red clear plastic sports water bottle,1,3.5,1139,0
+LF-1342,2026-02-02,Wednesday,Afternoon (12PM-5PM),Student Center,Keys,Red,Red dorm room key with keychain,0,10.5,462,0
+LF-1343,2026-03-31,Friday,Afternoon (12PM-5PM),Cafeteria,Tumbler/Bottle,Silver,Silver clear plastic sports water bottle,1,5.6,442,1
+LF-1344,2026-05-21,Friday,Morning (7AM-12PM),Student Center,Clothing/Bag,Green,Green black backpack with pencil case,1,2.0,598,1
+LF-1345,2026-05-18,Thursday,Morning (7AM-12PM),Main Library,Electronics,Gray,Gray flash drive 64gb,0,2.1,11405,1
+LF-1346,2026-04-16,Monday,Afternoon (12PM-5PM),Main Library,ID/Wallet,Silver,Silver student university id card with lanyard,1,10.5,151,1
+LF-1347,2026-03-20,Friday,Evening (5PM-9PM),Engineering Building,Tumbler/Bottle,White,White hydroflask style bottle with stickers,1,2.8,800,1
+LF-1348,2026-04-11,Tuesday,Afternoon (12PM-5PM),Science Hall,Clothing/Bag,Silver,Silver black backpack with pencil case,0,5.3,1220,1
+LF-1349,2026-02-20,Saturday,Evening (5PM-9PM),Engineering Building,Keys,Red,Red set of 3 brass keys on ring,0,4.1,266,1
+LF-1350,2026-05-09,Saturday,Afternoon (12PM-5PM),Engineering Building,Keys,Gray,Gray dorm room key with keychain,0,8.4,187,0
+LF-1351,2026-01-12,Thursday,Afternoon (12PM-5PM),Main Library,Books/Notes,White,White spiral notebook data structures,0,0.7,170,1
+LF-1352,2026-02-04,Thursday,Afternoon (12PM-5PM),Student Center,Tumbler/Bottle,Silver,Silver clear plastic sports water bottle,0,5.9,1379,0
+LF-1353,2026-01-05,Saturday,Evening (5PM-9PM),Engineering Building,Electronics,Blue,Blue wireless earbuds in charging case,0,4.7,8337,0
+LF-1354,2026-06-23,Tuesday,Evening (5PM-9PM),Student Center,ID/Wallet,White,White student university id card with lanyard,1,3.5,1835,1
+LF-1355,2026-06-25,Saturday,Afternoon (12PM-5PM),Student Center,Books/Notes,Silver,Silver textbook information systems,0,12.9,370,1
+LF-1356,2026-06-25,Thursday,Evening (5PM-9PM),Main Library,Tumbler/Bottle,Green,Green hydroflask style bottle with stickers,1,4.0,921,1
+LF-1357,2026-06-26,Monday,Morning (7AM-12PM),Science Hall,ID/Wallet,White,White leather bi-fold wallet with cash,1,3.7,1986,1
+LF-1358,2026-01-10,Friday,Evening (5PM-9PM),Gymnasium,Keys,Silver,Silver car key fob and padlock key,1,7.1,397,1
+LF-1359,2026-03-22,Friday,Morning (7AM-12PM),Student Center,Keys,Silver,Silver car key fob and padlock key,0,2.4,94,0
+LF-1360,2026-04-27,Friday,Afternoon (12PM-5PM),Admin Building,Electronics,White,White flash drive 64gb,1,1.1,10329,1
+LF-1361,2026-02-16,Tuesday,Morning (7AM-12PM),Main Library,Electronics,Green,Green black powerbank 10000mah,0,2.2,3436,0
+LF-1362,2026-03-13,Thursday,Evening (5PM-9PM),Engineering Building,ID/Wallet,Gray,Gray coin pouch with transit card,1,7.2,1179,1
+LF-1363,2026-06-28,Saturday,Evening (5PM-9PM),Main Library,Electronics,Gray,Gray black powerbank 10000mah,0,2.1,12935,1
+LF-1364,2026-02-24,Tuesday,Morning (7AM-12PM),Science Hall,Clothing/Bag,Gray,Gray black backpack with pencil case,0,9.7,1751,0
+LF-1365,2026-04-13,Wednesday,Morning (7AM-12PM),Cafeteria,Tumbler/Bottle,Blue,Blue hydroflask style bottle with stickers,0,2.4,1114,0
+LF-1366,2026-03-30,Friday,Afternoon (12PM-5PM),Main Library,ID/Wallet,Green,Green cardholder with library card,1,4.9,761,1
+LF-1367,2026-06-02,Monday,Morning (7AM-12PM),Student Center,Books/Notes,Black,Black binder with printed handouts,0,2.7,590,1
+LF-1368,2026-04-23,Friday,Evening (5PM-9PM),Student Center,Clothing/Bag,Red,Red zip-up hoodie jacket,1,8.6,1670,1
+LF-1369,2026-02-11,Friday,Afternoon (12PM-5PM),Student Center,Books/Notes,White,White spiral notebook data structures,0,2.8,157,0
+LF-1370,2026-01-05,Wednesday,Morning (7AM-12PM),Main Library,ID/Wallet,Gray,Gray cardholder with library card,1,5.6,1787,1
+LF-1371,2026-04-18,Wednesday,Evening (5PM-9PM),Main Library,Electronics,Blue,Blue scientific calculator casio,0,6.0,14726,1
+LF-1372,2026-04-02,Saturday,Afternoon (12PM-5PM),Main Library,ID/Wallet,White,White student university id card with lanyard,1,3.8,972,1
+LF-1373,2026-01-09,Thursday,Evening (5PM-9PM),Student Center,Electronics,Gray,Gray wireless earbuds in charging case,0,2.7,6797,0
+LF-1374,2026-04-24,Tuesday,Evening (5PM-9PM),Engineering Building,ID/Wallet,White,White coin pouch with transit card,1,16.6,1744,1
+LF-1375,2026-03-01,Friday,Morning (7AM-12PM),Main Library,Electronics,White,White black powerbank 10000mah,1,1.9,13440,1
+LF-1376,2026-06-06,Friday,Evening (5PM-9PM),Science Hall,Clothing/Bag,Gray,Gray black backpack with pencil case,0,3.3,508,1
+LF-1377,2026-05-10,Saturday,Afternoon (12PM-5PM),Cafeteria,Tumbler/Bottle,Silver,Silver insulated stainless steel tumbler,0,3.8,1415,1
+LF-1378,2026-07-02,Thursday,Evening (5PM-9PM),Main Library,Books/Notes,Gray,Gray textbook information systems,0,14.1,566,0
+LF-1379,2026-05-18,Tuesday,Evening (5PM-9PM),Main Library,ID/Wallet,Black,Black cardholder with library card,1,2.7,1130,1
+LF-1380,2026-04-17,Wednesday,Afternoon (12PM-5PM),Cafeteria,ID/Wallet,Blue,Blue cardholder with library card,1,2.2,1605,1
+LF-1381,2026-04-18,Saturday,Evening (5PM-9PM),Cafeteria,Books/Notes,Silver,Silver textbook information systems,0,26.4,807,0
+LF-1382,2026-01-07,Thursday,Afternoon (12PM-5PM),Gymnasium,Clothing/Bag,Gray,Gray zip-up hoodie jacket,1,11.4,1712,0
+LF-1383,2026-03-24,Friday,Afternoon (12PM-5PM),Cafeteria,ID/Wallet,White,White student university id card with lanyard,1,3.2,991,1
+LF-1384,2026-03-24,Wednesday,Evening (5PM-9PM),Main Library,ID/Wallet,Green,Green student university id card with lanyard,1,17.6,1989,1
+LF-1385,2026-05-14,Tuesday,Morning (7AM-12PM),Student Center,Electronics,Blue,Blue black powerbank 10000mah,0,13.2,4498,1
+LF-1386,2026-05-14,Friday,Afternoon (12PM-5PM),Main Library,Tumbler/Bottle,Red,Red hydroflask style bottle with stickers,0,9.7,505,1
+LF-1387,2026-06-23,Saturday,Afternoon (12PM-5PM),Science Hall,Clothing/Bag,Green,Green zip-up hoodie jacket,0,11.7,1811,0
+LF-1388,2026-05-16,Saturday,Evening (5PM-9PM),Main Library,Electronics,Green,Green scientific calculator casio,0,8.9,10990,0
+LF-1389,2026-04-28,Wednesday,Evening (5PM-9PM),Engineering Building,ID/Wallet,Silver,Silver leather bi-fold wallet with cash,1,6.3,205,1
+LF-1390,2026-04-12,Tuesday,Afternoon (12PM-5PM),Main Library,Electronics,Green,Green iphone charger cable and adapter,0,4.0,794,1
+LF-1391,2026-03-23,Tuesday,Evening (5PM-9PM),Student Center,Tumbler/Bottle,Blue,Blue insulated stainless steel tumbler,0,2.5,1291,0
+LF-1392,2026-03-28,Wednesday,Evening (5PM-9PM),Gymnasium,Tumbler/Bottle,Green,Green insulated stainless steel tumbler,0,11.0,1288,0
+LF-1393,2026-04-26,Thursday,Evening (5PM-9PM),Student Center,Electronics,Silver,Silver scientific calculator casio,0,4.0,13246,0
+LF-1394,2026-05-13,Monday,Afternoon (12PM-5PM),Cafeteria,Clothing/Bag,Gray,Gray black backpack with pencil case,0,1.3,2256,1
+LF-1395,2026-03-16,Friday,Morning (7AM-12PM),Main Library,Books/Notes,Green,Green spiral notebook data structures,1,4.8,270,0
+LF-1396,2026-05-24,Friday,Afternoon (12PM-5PM),Engineering Building,ID/Wallet,Red,Red coin pouch with transit card,1,8.9,426,1
+LF-1397,2026-01-31,Saturday,Afternoon (12PM-5PM),Cafeteria,Umbrella,Gray,Gray foldable automatic umbrella,0,1.0,246,1
+LF-1398,2026-02-08,Wednesday,Morning (7AM-12PM),Student Center,Clothing/Bag,Black,Black canvas tote bag,0,4.7,1657,0
+LF-1399,2026-03-06,Tuesday,Morning (7AM-12PM),Engineering Building,Clothing/Bag,Black,Black zip-up hoodie jacket,0,15.5,2226,0
+LF-1400,2026-02-24,Tuesday,Evening (5PM-9PM),Student Center,Keys,Gray,Gray car key fob and padlock key,0,7.5,164,0
+LF-1401,2026-01-26,Saturday,Evening (5PM-9PM),Engineering Building,Electronics,Silver,Silver flash drive 64gb,0,1.8,10926,1
+LF-1402,2026-03-02,Monday,Evening (5PM-9PM),Main Library,Tumbler/Bottle,White,White clear plastic sports water bottle,0,1.0,543,1
+LF-1403,2026-03-19,Monday,Morning (7AM-12PM),Main Library,Tumbler/Bottle,Red,Red hydroflask style bottle with stickers,0,1.6,367,1
+LF-1404,2026-06-01,Thursday,Afternoon (12PM-5PM),Engineering Building,ID/Wallet,White,White leather bi-fold wallet with cash,1,6.0,172,0
+LF-1405,2026-04-06,Thursday,Evening (5PM-9PM),Engineering Building,Clothing/Bag,Black,Black canvas tote bag,0,4.6,1477,0
+LF-1406,2026-06-07,Tuesday,Evening (5PM-9PM),Engineering Building,Books/Notes,Black,Black spiral notebook data structures,0,5.5,930,0
+LF-1407,2026-06-10,Saturday,Morning (7AM-12PM),Student Center,Umbrella,Gray,Gray foldable automatic umbrella,0,5.2,467,0
+LF-1408,2026-03-13,Monday,Evening (5PM-9PM),Student Center,Keys,Green,Green car key fob and padlock key,0,1.9,261,1
+LF-1409,2026-04-01,Saturday,Afternoon (12PM-5PM),Cafeteria,Clothing/Bag,Black,Black zip-up hoodie jacket,0,5.0,1295,1
+LF-1410,2026-04-14,Thursday,Evening (5PM-9PM),Main Library,Tumbler/Bottle,Blue,Blue insulated stainless steel tumbler,1,8.3,1491,1
+LF-1411,2026-03-14,Saturday,Evening (5PM-9PM),Main Library,ID/Wallet,White,White coin pouch with transit card,1,3.5,579,1
+LF-1412,2026-06-19,Friday,Morning (7AM-12PM),Main Library,ID/Wallet,White,White cardholder with library card,1,1.3,192,1
+LF-1413,2026-04-29,Saturday,Afternoon (12PM-5PM),Gymnasium,Umbrella,Gray,Gray compact travel umbrella,0,16.5,183,1
+LF-1414,2026-01-10,Friday,Afternoon (12PM-5PM),Student Center,Clothing/Bag,Blue,Blue canvas tote bag,0,6.3,1404,0
+LF-1415,2026-04-20,Thursday,Afternoon (12PM-5PM),Main Library,Tumbler/Bottle,Black,Black clear plastic sports water bottle,0,2.5,939,1
+LF-1416,2026-02-11,Tuesday,Afternoon (12PM-5PM),Student Center,Keys,White,White dorm room key with keychain,0,1.4,184,0
+LF-1417,2026-03-02,Saturday,Afternoon (12PM-5PM),Main Library,Tumbler/Bottle,Blue,Blue hydroflask style bottle with stickers,1,6.4,465,1
+LF-1418,2026-03-02,Thursday,Afternoon (12PM-5PM),Main Library,Tumbler/Bottle,Black,Black insulated stainless steel tumbler,0,11.7,309,1
+LF-1419,2026-04-02,Monday,Morning (7AM-12PM),Main Library,Books/Notes,White,White binder with printed handouts,1,1.1,534,1
+LF-1420,2026-05-31,Tuesday,Morning (7AM-12PM),Engineering Building,Keys,Gray,Gray dorm room key with keychain,0,20.8,62,1
+LF-1421,2026-01-09,Wednesday,Afternoon (12PM-5PM),Cafeteria,ID/Wallet,Green,Green cardholder with library card,1,1.6,891,1
+LF-1422,2026-05-19,Wednesday,Afternoon (12PM-5PM),Main Library,Electronics,Blue,Blue black powerbank 10000mah,0,1.1,3826,1
+LF-1423,2026-05-11,Saturday,Evening (5PM-9PM),Science Hall,Umbrella,Red,Red foldable automatic umbrella,0,1.6,318,1
+LF-1424,2026-06-21,Thursday,Afternoon (12PM-5PM),Cafeteria,Tumbler/Bottle,White,White clear plastic sports water bottle,0,1.9,1156,0
+LF-1425,2026-03-14,Thursday,Afternoon (12PM-5PM),Main Library,Clothing/Bag,Gray,Gray black backpack with pencil case,1,0.7,2055,1
+LF-1426,2026-02-06,Friday,Evening (5PM-9PM),Science Hall,Keys,Blue,Blue car key fob and padlock key,0,8.9,124,0
+LF-1427,2026-04-09,Wednesday,Evening (5PM-9PM),Main Library,Tumbler/Bottle,Blue,Blue insulated stainless steel tumbler,1,2.1,420,0
+LF-1428,2026-01-08,Thursday,Morning (7AM-12PM),Engineering Building,Umbrella,Blue,Blue foldable automatic umbrella,0,3.9,576,0
+LF-1429,2026-06-16,Tuesday,Morning (7AM-12PM),Student Center,Clothing/Bag,Gray,Gray zip-up hoodie jacket,1,16.0,550,1
+LF-1430,2026-05-10,Tuesday,Evening (5PM-9PM),Engineering Building,Keys,Black,Black set of 3 brass keys on ring,0,10.0,264,0
+LF-1431,2026-06-11,Wednesday,Evening (5PM-9PM),Main Library,ID/Wallet,Silver,Silver leather bi-fold wallet with cash,1,4.7,788,0
+LF-1432,2026-01-20,Saturday,Morning (7AM-12PM),Admin Building,Keys,Blue,Blue car key fob and padlock key,0,4.4,464,0
+LF-1433,2026-06-25,Tuesday,Morning (7AM-12PM),Engineering Building,Clothing/Bag,White,White black backpack with pencil case,0,2.7,664,1
+LF-1434,2026-03-23,Tuesday,Evening (5PM-9PM),Main Library,ID/Wallet,Blue,Blue coin pouch with transit card,1,2.9,552,1
+LF-1435,2026-02-16,Friday,Morning (7AM-12PM),Main Library,Electronics,Blue,Blue wireless earbuds in charging case,1,4.3,4016,1
+LF-1436,2026-01-29,Saturday,Afternoon (12PM-5PM),Engineering Building,ID/Wallet,Black,Black coin pouch with transit card,1,14.0,318,1
+LF-1437,2026-02-28,Saturday,Afternoon (12PM-5PM),Admin Building,Books/Notes,Black,Black binder with printed handouts,1,3.6,844,1
+LF-1438,2026-02-15,Saturday,Evening (5PM-9PM),Main Library,Electronics,Silver,Silver flash drive 64gb,1,3.1,2748,1
+LF-1439,2026-06-21,Monday,Morning (7AM-12PM),Admin Building,Umbrella,Silver,Silver large golf umbrella,1,4.1,572,0
+LF-1440,2026-02-03,Thursday,Evening (5PM-9PM),Main Library,Clothing/Bag,Red,Red black backpack with pencil case,0,2.0,1079,1
+LF-1441,2026-03-10,Thursday,Afternoon (12PM-5PM),Cafeteria,ID/Wallet,Black,Black student university id card with lanyard,1,9.6,1823,0
+LF-1442,2026-06-15,Wednesday,Morning (7AM-12PM),Main Library,Books/Notes,Silver,Silver spiral notebook data structures,1,1.7,1088,1
+LF-1443,2026-01-08,Wednesday,Afternoon (12PM-5PM),Student Center,ID/Wallet,Gray,Gray coin pouch with transit card,1,5.7,593,1
+LF-1444,2026-04-09,Tuesday,Evening (5PM-9PM),Gymnasium,Tumbler/Bottle,Silver,Silver insulated stainless steel tumbler,1,2.4,1092,1
+LF-1445,2026-02-14,Tuesday,Afternoon (12PM-5PM),Student Center,Books/Notes,Green,Green textbook information systems,0,4.8,221,0
+LF-1446,2026-03-31,Tuesday,Morning (7AM-12PM),Cafeteria,Tumbler/Bottle,Green,Green clear plastic sports water bottle,0,26.3,755,1
+LF-1447,2026-03-14,Thursday,Morning (7AM-12PM),Admin Building,Tumbler/Bottle,White,White insulated stainless steel tumbler,0,6.3,1227,1
+LF-1448,2026-02-13,Friday,Afternoon (12PM-5PM),Cafeteria,Electronics,Green,Green wireless earbuds in charging case,0,19.1,4854,1
+LF-1449,2026-01-26,Saturday,Morning (7AM-12PM),Main Library,Umbrella,Black,Black compact travel umbrella,1,2.1,215,0
+LF-1450,2026-04-11,Wednesday,Evening (5PM-9PM),Student Center,Clothing/Bag,Red,Red prescription eyeglasses in case,0,8.3,1848,0
+LF-1451,2026-03-15,Wednesday,Morning (7AM-12PM),Student Center,Keys,Silver,Silver car key fob and padlock key,1,4.9,116,1
+LF-1452,2026-03-29,Tuesday,Afternoon (12PM-5PM),Main Library,Tumbler/Bottle,Black,Black hydroflask style bottle with stickers,0,2.6,525,0
+LF-1453,2026-03-24,Friday,Evening (5PM-9PM),Main Library,Tumbler/Bottle,Black,Black clear plastic sports water bottle,0,4.2,1198,1
+LF-1454,2026-06-08,Monday,Evening (5PM-9PM),Main Library,Tumbler/Bottle,Green,Green clear plastic sports water bottle,0,4.5,1315,0
+LF-1455,2026-05-09,Wednesday,Evening (5PM-9PM),Main Library,ID/Wallet,Green,Green student university id card with lanyard,1,3.4,837,1
+LF-1456,2026-04-05,Friday,Afternoon (12PM-5PM),Main Library,ID/Wallet,Red,Red cardholder with library card,1,6.9,1565,0
+LF-1457,2026-03-14,Wednesday,Evening (5PM-9PM),Main Library,Tumbler/Bottle,Silver,Silver hydroflask style bottle with stickers,0,24.8,795,1
+LF-1458,2026-04-04,Tuesday,Evening (5PM-9PM),Gymnasium,Tumbler/Bottle,Blue,Blue insulated stainless steel tumbler,0,5.0,1037,0
+LF-1459,2026-02-28,Saturday,Afternoon (12PM-5PM),Cafeteria,ID/Wallet,Gray,Gray coin pouch with transit card,1,6.9,1779,1
+LF-1460,2026-03-09,Wednesday,Afternoon (12PM-5PM),Student Center,ID/Wallet,Green,Green student university id card with lanyard,1,4.7,457,1
+LF-1461,2026-06-04,Friday,Afternoon (12PM-5PM),Student Center,Tumbler/Bottle,Red,Red hydroflask style bottle with stickers,0,6.1,804,1
+LF-1462,2026-06-24,Thursday,Afternoon (12PM-5PM),Student Center,Books/Notes,Green,Green binder with printed handouts,1,38.8,315,0
+LF-1463,2026-06-23,Tuesday,Evening (5PM-9PM),Gymnasium,Books/Notes,Gray,Gray spiral notebook data structures,0,2.5,1196,1
+LF-1464,2026-03-10,Friday,Evening (5PM-9PM),Main Library,Electronics,Blue,Blue flash drive 64gb,0,9.6,13893,1
+LF-1465,2026-03-22,Friday,Morning (7AM-12PM),Main Library,ID/Wallet,Green,Green leather bi-fold wallet with cash,1,1.9,145,1
+LF-1466,2026-02-16,Thursday,Evening (5PM-9PM),Main Library,Electronics,Red,Red scientific calculator casio,0,1.5,2500,1
+LF-1467,2026-06-14,Wednesday,Afternoon (12PM-5PM),Science Hall,Books/Notes,Blue,Blue binder with printed handouts,0,14.7,1162,0
+LF-1468,2026-02-09,Thursday,Evening (5PM-9PM),Main Library,Tumbler/Bottle,Red,Red insulated stainless steel tumbler,0,18.0,1224,0
+LF-1469,2026-06-22,Monday,Afternoon (12PM-5PM),Main Library,Electronics,White,White scientific calculator casio,1,1.3,1118,1
+LF-1470,2026-03-18,Thursday,Morning (7AM-12PM),Student Center,ID/Wallet,Red,Red coin pouch with transit card,1,6.4,1408,1
+LF-1471,2026-02-14,Tuesday,Morning (7AM-12PM),Student Center,Electronics,Red,Red wireless earbuds in charging case,1,4.3,8532,1
+LF-1472,2026-04-20,Thursday,Afternoon (12PM-5PM),Cafeteria,Clothing/Bag,White,White black backpack with pencil case,0,4.0,2172,0
+LF-1473,2026-04-07,Monday,Morning (7AM-12PM),Cafeteria,ID/Wallet,Green,Green coin pouch with transit card,1,15.1,561,1
+LF-1474,2026-01-24,Monday,Morning (7AM-12PM),Student Center,ID/Wallet,Red,Red cardholder with library card,1,14.2,1393,1
+LF-1475,2026-05-21,Thursday,Afternoon (12PM-5PM),Gymnasium,Clothing/Bag,Gray,Gray black backpack with pencil case,0,20.7,1904,0
+LF-1476,2026-05-25,Tuesday,Afternoon (12PM-5PM),Main Library,Umbrella,Red,Red large golf umbrella,0,1.9,211,1
+LF-1477,2026-04-20,Monday,Evening (5PM-9PM),Science Hall,Tumbler/Bottle,Blue,Blue hydroflask style bottle with stickers,1,0.8,246,1
+LF-1478,2026-02-16,Monday,Morning (7AM-12PM),Cafeteria,Umbrella,Blue,Blue large golf umbrella,0,0.9,152,0
+LF-1479,2026-01-26,Thursday,Afternoon (12PM-5PM),Student Center,Electronics,Black,Black flash drive 64gb,0,2.2,14165,1
+LF-1480,2026-05-12,Friday,Afternoon (12PM-5PM),Main Library,ID/Wallet,Red,Red leather bi-fold wallet with cash,1,6.3,924,1
+LF-1481,2026-04-25,Tuesday,Morning (7AM-12PM),Main Library,Electronics,Silver,Silver black powerbank 10000mah,0,4.9,7325,0
+LF-1482,2026-01-22,Thursday,Afternoon (12PM-5PM),Admin Building,Clothing/Bag,White,White prescription eyeglasses in case,0,0.9,1942,0
+LF-1483,2026-06-08,Monday,Afternoon (12PM-5PM),Main Library,Tumbler/Bottle,Blue,Blue hydroflask style bottle with stickers,0,1.3,845,0
+LF-1484,2026-05-22,Saturday,Morning (7AM-12PM),Cafeteria,Tumbler/Bottle,White,White clear plastic sports water bottle,1,11.2,1322,0
+LF-1485,2026-03-12,Tuesday,Morning (7AM-12PM),Cafeteria,ID/Wallet,Black,Black leather bi-fold wallet with cash,1,16.2,1309,1
+LF-1486,2026-06-29,Wednesday,Morning (7AM-12PM),Student Center,Electronics,Silver,Silver flash drive 64gb,1,4.4,4724,1
+LF-1487,2026-06-13,Tuesday,Evening (5PM-9PM),Main Library,Tumbler/Bottle,Green,Green hydroflask style bottle with stickers,0,6.6,550,1
+LF-1488,2026-04-04,Tuesday,Evening (5PM-9PM),Student Center,ID/Wallet,Green,Green coin pouch with transit card,1,12.2,1917,1
+LF-1489,2026-06-21,Friday,Evening (5PM-9PM),Science Hall,Keys,Black,Black car key fob and padlock key,1,11.7,77,0
+LF-1490,2026-06-12,Thursday,Evening (5PM-9PM),Student Center,Tumbler/Bottle,Blue,Blue hydroflask style bottle with stickers,1,10.3,592,1
+LF-1491,2026-03-03,Friday,Afternoon (12PM-5PM),Engineering Building,Keys,Silver,Silver dorm room key with keychain,0,0.8,276,0
+LF-1492,2026-05-31,Friday,Afternoon (12PM-5PM),Main Library,Tumbler/Bottle,Green,Green clear plastic sports water bottle,0,1.3,1249,0
+LF-1493,2026-04-18,Wednesday,Morning (7AM-12PM),Engineering Building,Electronics,Silver,Silver scientific calculator casio,0,1.0,8457,1
+LF-1494,2026-06-25,Thursday,Afternoon (12PM-5PM),Cafeteria,ID/Wallet,Blue,Blue leather bi-fold wallet with cash,1,2.3,650,1
+LF-1495,2026-01-11,Friday,Morning (7AM-12PM),Main Library,Umbrella,Red,Red large golf umbrella,0,9.8,357,1
+LF-1496,2026-05-26,Wednesday,Evening (5PM-9PM),Student Center,Books/Notes,Blue,Blue textbook information systems,0,9.0,500,0
+LF-1497,2026-04-15,Friday,Evening (5PM-9PM),Engineering Building,Keys,Gray,Gray set of 3 brass keys on ring,0,10.3,68,0
+LF-1498,2026-01-20,Tuesday,Afternoon (12PM-5PM),Engineering Building,Electronics,White,White scientific calculator casio,1,9.5,9136,0
+LF-1499,2026-03-06,Monday,Evening (5PM-9PM),Engineering Building,Umbrella,White,White large golf umbrella,0,3.3,283,1
+LF-1500,2026-03-04,Monday,Afternoon (12PM-5PM),Main Library,Tumbler/Bottle,White,White clear plastic sports water bottle,1,8.6,1249,0
+LF-1501,2026-04-30,Saturday,Morning (7AM-12PM),Science Hall,ID/Wallet,Red,Red cardholder with library card,1,1.0,1147,1
+LF-1502,2026-01-15,Tuesday,Morning (7AM-12PM),Engineering Building,ID/Wallet,Black,Black leather bi-fold wallet with cash,1,7.0,1963,1
+LF-1503,2026-06-19,Wednesday,Afternoon (12PM-5PM),Gymnasium,Keys,Red,Red set of 3 brass keys on ring,0,7.1,320,0
+LF-1504,2026-05-21,Wednesday,Evening (5PM-9PM),Engineering Building,ID/Wallet,Red,Red cardholder with library card,1,3.2,1771,1
+LF-1505,2026-04-30,Friday,Evening (5PM-9PM),Science Hall,Clothing/Bag,Gray,Gray canvas tote bag,1,1.7,859,0
+LF-1506,2026-03-26,Friday,Evening (5PM-9PM),Student Center,ID/Wallet,White,White student university id card with lanyard,1,2.3,620,1
+LF-1507,2026-06-11,Wednesday,Afternoon (12PM-5PM),Gymnasium,Tumbler/Bottle,Red,Red clear plastic sports water bottle,1,1.8,606,1
+LF-1508,2026-03-21,Saturday,Afternoon (12PM-5PM),Gymnasium,Keys,Silver,Silver set of 3 brass keys on ring,1,7.7,73,0
+LF-1509,2026-02-26,Friday,Afternoon (12PM-5PM),Main Library,Electronics,Blue,Blue flash drive 64gb,0,2.3,10855,0
+LF-1510,2026-02-26,Monday,Morning (7AM-12PM),Student Center,Tumbler/Bottle,Black,Black clear plastic sports water bottle,1,4.9,937,1
+LF-1511,2026-01-11,Monday,Evening (5PM-9PM),Main Library,Clothing/Bag,Gray,Gray zip-up hoodie jacket,0,0.5,1171,0
+LF-1512,2026-04-22,Wednesday,Afternoon (12PM-5PM),Cafeteria,ID/Wallet,Blue,Blue leather bi-fold wallet with cash,1,4.7,309,1
+LF-1513,2026-01-26,Wednesday,Evening (5PM-9PM),Engineering Building,Clothing/Bag,Blue,Blue black backpack with pencil case,0,5.3,1717,0
+LF-1514,2026-04-15,Tuesday,Evening (5PM-9PM),Main Library,Clothing/Bag,Red,Red canvas tote bag,0,1.1,1672,0
+LF-1515,2026-01-21,Saturday,Evening (5PM-9PM),Engineering Building,Electronics,Red,Red black powerbank 10000mah,0,10.3,4051,0
+LF-1516,2026-01-26,Tuesday,Afternoon (12PM-5PM),Student Center,Electronics,Black,Black black powerbank 10000mah,1,3.5,1722,1
+LF-1517,2026-01-13,Monday,Afternoon (12PM-5PM),Cafeteria,Tumbler/Bottle,Green,Green insulated stainless steel tumbler,0,4.0,1302,0
+LF-1518,2026-05-20,Friday,Morning (7AM-12PM),Student Center,Electronics,White,White wireless earbuds in charging case,0,1.0,4345,1
+LF-1519,2026-03-01,Thursday,Afternoon (12PM-5PM),Main Library,Clothing/Bag,Blue,Blue canvas tote bag,1,0.7,1123,1
+LF-1520,2026-04-17,Wednesday,Afternoon (12PM-5PM),Cafeteria,Clothing/Bag,White,White prescription eyeglasses in case,0,6.6,2060,0
+LF-1521,2026-05-29,Tuesday,Evening (5PM-9PM),Engineering Building,Tumbler/Bottle,Green,Green hydroflask style bottle with stickers,0,5.2,1204,0
+LF-1522,2026-04-26,Tuesday,Morning (7AM-12PM),Engineering Building,Clothing/Bag,Red,Red zip-up hoodie jacket,0,6.5,1346,0
+LF-1523,2026-03-07,Friday,Afternoon (12PM-5PM),Cafeteria,Tumbler/Bottle,Gray,Gray clear plastic sports water bottle,0,0.8,867,0
+LF-1524,2026-04-27,Saturday,Afternoon (12PM-5PM),Cafeteria,ID/Wallet,Black,Black cardholder with library card,1,8.3,436,0
+LF-1525,2026-03-21,Tuesday,Morning (7AM-12PM),Engineering Building,Keys,Red,Red set of 3 brass keys on ring,0,7.0,154,1
+LF-1526,2026-03-07,Thursday,Afternoon (12PM-5PM),Main Library,Electronics,Black,Black flash drive 64gb,0,10.1,5113,1
+LF-1527,2026-03-03,Saturday,Afternoon (12PM-5PM),Cafeteria,Tumbler/Bottle,Blue,Blue insulated stainless steel tumbler,1,8.5,1043,1
+LF-1528,2026-05-06,Wednesday,Afternoon (12PM-5PM),Main Library,Tumbler/Bottle,Red,Red hydroflask style bottle with stickers,1,5.9,1327,1
+LF-1529,2026-05-22,Saturday,Evening (5PM-9PM),Student Center,Keys,Gray,Gray set of 3 brass keys on ring,1,8.2,413,0
+LF-1530,2026-06-28,Thursday,Morning (7AM-12PM),Student Center,ID/Wallet,Silver,Silver cardholder with library card,1,0.9,276,0
+LF-1531,2026-05-30,Saturday,Morning (7AM-12PM),Science Hall,Books/Notes,Red,Red binder with printed handouts,1,5.9,182,1
+LF-1532,2026-01-29,Monday,Evening (5PM-9PM),Student Center,Tumbler/Bottle,Black,Black clear plastic sports water bottle,0,2.6,1352,1
+LF-1533,2026-06-20,Monday,Evening (5PM-9PM),Main Library,Tumbler/Bottle,Gray,Gray insulated stainless steel tumbler,0,0.6,1443,0
+LF-1534,2026-02-02,Wednesday,Morning (7AM-12PM),Main Library,Books/Notes,Gray,Gray spiral notebook data structures,0,6.5,174,0
+LF-1535,2026-04-17,Monday,Morning (7AM-12PM),Cafeteria,ID/Wallet,White,White student university id card with lanyard,1,0.7,1066,1
+LF-1536,2026-03-22,Tuesday,Morning (7AM-12PM),Gymnasium,Tumbler/Bottle,Silver,Silver insulated stainless steel tumbler,0,21.7,997,0
+LF-1537,2026-01-06,Tuesday,Evening (5PM-9PM),Student Center,Electronics,Black,Black iphone charger cable and adapter,0,3.2,14250,0
+LF-1538,2026-02-19,Thursday,Afternoon (12PM-5PM),Engineering Building,Books/Notes,White,White spiral notebook data structures,0,3.4,369,0
+LF-1539,2026-03-22,Thursday,Afternoon (12PM-5PM),Cafeteria,Clothing/Bag,Silver,Silver canvas tote bag,0,17.6,2488,1
+LF-1540,2026-03-30,Wednesday,Afternoon (12PM-5PM),Cafeteria,Tumbler/Bottle,Gray,Gray hydroflask style bottle with stickers,0,3.5,211,0
+LF-1541,2026-02-10,Monday,Evening (5PM-9PM),Engineering Building,Umbrella,Black,Black compact travel umbrella,0,2.3,365,1
+LF-1542,2026-06-19,Monday,Afternoon (12PM-5PM),Main Library,Electronics,White,White iphone charger cable and adapter,0,1.8,11609,0
+LF-1543,2026-01-14,Wednesday,Afternoon (12PM-5PM),Cafeteria,Tumbler/Bottle,Red,Red insulated stainless steel tumbler,1,7.1,513,1
+LF-1544,2026-03-27,Wednesday,Evening (5PM-9PM),Student Center,Keys,Silver,Silver set of 3 brass keys on ring,0,14.0,99,1
+LF-1545,2026-06-01,Wednesday,Afternoon (12PM-5PM),Student Center,ID/Wallet,Blue,Blue leather bi-fold wallet with cash,1,1.5,909,1
+LF-1546,2026-01-28,Thursday,Morning (7AM-12PM),Cafeteria,ID/Wallet,Green,Green student university id card with lanyard,1,3.5,1409,1
+LF-1547,2026-05-22,Tuesday,Afternoon (12PM-5PM),Engineering Building,Keys,Green,Green car key fob and padlock key,0,2.1,461,0
+LF-1548,2026-02-25,Saturday,Afternoon (12PM-5PM),Cafeteria,ID/Wallet,Blue,Blue leather bi-fold wallet with cash,1,8.6,484,1
+LF-1549,2026-04-20,Monday,Evening (5PM-9PM),Main Library,ID/Wallet,Black,Black cardholder with library card,1,2.4,455,1
+LF-1550,2026-03-07,Saturday,Morning (7AM-12PM),Gymnasium,Tumbler/Bottle,Gray,Gray hydroflask style bottle with stickers,1,2.6,686,1
+LF-1551,2026-02-08,Thursday,Evening (5PM-9PM),Main Library,Tumbler/Bottle,Red,Red hydroflask style bottle with stickers,1,16.8,236,0
+LF-1552,2026-01-29,Friday,Evening (5PM-9PM),Gymnasium,Tumbler/Bottle,Black,Black hydroflask style bottle with stickers,1,30.1,1117,1
+LF-1553,2026-06-17,Monday,Evening (5PM-9PM),Main Library,Electronics,Red,Red flash drive 64gb,1,6.0,3247,0
+LF-1554,2026-05-11,Thursday,Morning (7AM-12PM),Engineering Building,ID/Wallet,Red,Red coin pouch with transit card,1,6.6,815,1
+LF-1555,2026-04-12,Tuesday,Evening (5PM-9PM),Admin Building,ID/Wallet,Black,Black cardholder with library card,1,4.4,1906,0
+LF-1556,2026-04-21,Thursday,Afternoon (12PM-5PM),Student Center,ID/Wallet,Black,Black cardholder with library card,1,1.2,691,1
+LF-1557,2026-02-03,Thursday,Afternoon (12PM-5PM),Main Library,Electronics,Blue,Blue flash drive 64gb,0,5.1,3891,1
+LF-1558,2026-03-15,Tuesday,Evening (5PM-9PM),Main Library,Tumbler/Bottle,White,White clear plastic sports water bottle,1,5.1,464,0
+LF-1559,2026-06-19,Thursday,Afternoon (12PM-5PM),Main Library,Electronics,Black,Black black powerbank 10000mah,0,16.6,6528,1
+LF-1560,2026-03-15,Thursday,Evening (5PM-9PM),Engineering Building,Books/Notes,Red,Red textbook information systems,0,1.6,977,1
+LF-1561,2026-01-26,Monday,Evening (5PM-9PM),Main Library,Electronics,Silver,Silver iphone charger cable and adapter,0,0.6,14642,1
+LF-1562,2026-03-04,Thursday,Afternoon (12PM-5PM),Gymnasium,Keys,Gray,Gray car key fob and padlock key,0,2.8,336,1
+LF-1563,2026-05-24,Saturday,Afternoon (12PM-5PM),Student Center,ID/Wallet,Blue,Blue coin pouch with transit card,1,2.4,1828,1
+LF-1564,2026-06-11,Wednesday,Afternoon (12PM-5PM),Student Center,Tumbler/Bottle,White,White insulated stainless steel tumbler,0,4.4,1493,0
+LF-1565,2026-06-18,Thursday,Evening (5PM-9PM),Student Center,Books/Notes,Gray,Gray textbook information systems,0,9.2,598,0
+LF-1566,2026-07-03,Saturday,Afternoon (12PM-5PM),Main Library,Keys,Silver,Silver car key fob and padlock key,0,7.2,97,1
+LF-1567,2026-03-22,Friday,Evening (5PM-9PM),Engineering Building,Umbrella,White,White compact travel umbrella,0,6.8,559,0
+LF-1568,2026-05-25,Saturday,Afternoon (12PM-5PM),Main Library,Tumbler/Bottle,Green,Green clear plastic sports water bottle,0,5.9,1307,1
+LF-1569,2026-02-22,Monday,Afternoon (12PM-5PM),Cafeteria,Clothing/Bag,Silver,Silver canvas tote bag,0,0.5,2410,0
+LF-1570,2026-02-19,Wednesday,Afternoon (12PM-5PM),Engineering Building,Electronics,Red,Red scientific calculator casio,0,2.6,14321,1
+LF-1571,2026-02-19,Saturday,Morning (7AM-12PM),Engineering Building,Keys,Red,Red car key fob and padlock key,0,8.8,199,0
+LF-1572,2026-04-19,Friday,Evening (5PM-9PM),Student Center,Electronics,Gray,Gray wireless earbuds in charging case,1,10.3,5795,1
+LF-1573,2026-04-15,Monday,Morning (7AM-12PM),Student Center,ID/Wallet,Silver,Silver coin pouch with transit card,1,7.0,232,1
+LF-1574,2026-03-09,Monday,Morning (7AM-12PM),Main Library,Tumbler/Bottle,Blue,Blue insulated stainless steel tumbler,1,6.1,962,1
+LF-1575,2026-01-14,Wednesday,Afternoon (12PM-5PM),Cafeteria,Tumbler/Bottle,Black,Black clear plastic sports water bottle,0,3.6,395,0
+LF-1576,2026-04-03,Wednesday,Afternoon (12PM-5PM),Main Library,Tumbler/Bottle,Red,Red clear plastic sports water bottle,0,35.0,736,0
+LF-1577,2026-01-18,Monday,Afternoon (12PM-5PM),Cafeteria,Umbrella,Black,Black large golf umbrella,0,11.1,428,0
+LF-1578,2026-01-31,Monday,Afternoon (12PM-5PM),Engineering Building,ID/Wallet,Gray,Gray student university id card with lanyard,1,4.9,563,1
+LF-1579,2026-01-17,Thursday,Morning (7AM-12PM),Science Hall,Clothing/Bag,Gray,Gray canvas tote bag,0,1.0,1515,0
+LF-1580,2026-03-08,Friday,Evening (5PM-9PM),Student Center,Umbrella,Silver,Silver foldable automatic umbrella,0,2.7,222,1
+LF-1581,2026-04-19,Saturday,Afternoon (12PM-5PM),Student Center,Books/Notes,Gray,Gray spiral notebook data structures,0,0.6,1177,0
+LF-1582,2026-04-20,Saturday,Afternoon (12PM-5PM),Main Library,Books/Notes,White,White binder with printed handouts,0,3.6,431,1
+LF-1583,2026-03-16,Thursday,Afternoon (12PM-5PM),Cafeteria,ID/Wallet,Green,Green leather bi-fold wallet with cash,1,13.2,317,0
+LF-1584,2026-02-07,Saturday,Afternoon (12PM-5PM),Science Hall,Keys,Blue,Blue set of 3 brass keys on ring,0,1.8,180,0
+LF-1585,2026-03-23,Saturday,Evening (5PM-9PM),Science Hall,Tumbler/Bottle,Green,Green insulated stainless steel tumbler,0,6.3,611,0
+LF-1586,2026-02-26,Saturday,Evening (5PM-9PM),Engineering Building,Keys,Red,Red dorm room key with keychain,1,8.5,484,1
+LF-1587,2026-03-27,Friday,Afternoon (12PM-5PM),Gymnasium,Tumbler/Bottle,White,White clear plastic sports water bottle,0,3.1,321,0
+LF-1588,2026-04-13,Thursday,Morning (7AM-12PM),Main Library,Tumbler/Bottle,White,White clear plastic sports water bottle,0,9.4,1190,0
+LF-1589,2026-03-23,Wednesday,Evening (5PM-9PM),Main Library,Books/Notes,Gray,Gray binder with printed handouts,1,2.0,667,1
+LF-1590,2026-03-14,Friday,Afternoon (12PM-5PM),Science Hall,Tumbler/Bottle,Gray,Gray hydroflask style bottle with stickers,0,9.1,942,0
+LF-1591,2026-05-08,Monday,Evening (5PM-9PM),Cafeteria,Clothing/Bag,Gray,Gray prescription eyeglasses in case,1,1.3,2252,1
+LF-1592,2026-04-14,Thursday,Evening (5PM-9PM),Student Center,Tumbler/Bottle,Red,Red clear plastic sports water bottle,1,7.6,1440,0
+LF-1593,2026-03-19,Saturday,Morning (7AM-12PM),Engineering Building,Tumbler/Bottle,Green,Green insulated stainless steel tumbler,0,12.4,1380,0
+LF-1594,2026-02-10,Tuesday,Evening (5PM-9PM),Student Center,Electronics,White,White black powerbank 10000mah,0,2.3,12857,0
+LF-1595,2026-06-02,Tuesday,Afternoon (12PM-5PM),Main Library,ID/Wallet,White,White cardholder with library card,1,1.3,325,1
+LF-1596,2026-06-28,Saturday,Afternoon (12PM-5PM),Main Library,Books/Notes,Black,Black binder with printed handouts,1,1.4,668,1
+LF-1597,2026-05-29,Saturday,Morning (7AM-12PM),Engineering Building,Umbrella,Black,Black compact travel umbrella,1,6.7,296,1
+LF-1598,2026-06-14,Monday,Morning (7AM-12PM),Student Center,Umbrella,Black,Black compact travel umbrella,1,15.2,199,1
+LF-1599,2026-02-04,Friday,Afternoon (12PM-5PM),Student Center,Clothing/Bag,Green,Green zip-up hoodie jacket,0,1.3,513,1
+LF-1600,2026-04-26,Monday,Morning (7AM-12PM),Main Library,Tumbler/Bottle,Silver,Silver hydroflask style bottle with stickers,0,4.9,1303,0
+LF-1601,2026-04-27,Monday,Afternoon (12PM-5PM),Engineering Building,Keys,White,White car key fob and padlock key,1,1.3,164,1
+LF-1602,2026-06-21,Monday,Evening (5PM-9PM),Main Library,Electronics,Red,Red iphone charger cable and adapter,0,1.7,8333,1
+LF-1603,2026-06-11,Friday,Morning (7AM-12PM),Student Center,Books/Notes,Silver,Silver spiral notebook data structures,1,14.4,737,1
+LF-1604,2026-03-25,Monday,Evening (5PM-9PM),Student Center,Tumbler/Bottle,Silver,Silver clear plastic sports water bottle,0,1.7,798,1
+LF-1605,2026-02-23,Friday,Afternoon (12PM-5PM),Main Library,ID/Wallet,Green,Green coin pouch with transit card,1,5.8,718,1
+LF-1606,2026-02-18,Saturday,Evening (5PM-9PM),Engineering Building,Umbrella,Green,Green large golf umbrella,0,5.8,365,0
+LF-1607,2026-04-30,Tuesday,Afternoon (12PM-5PM),Main Library,Books/Notes,Silver,Silver binder with printed handouts,0,1.7,1074,0
+LF-1608,2026-01-05,Monday,Evening (5PM-9PM),Student Center,Umbrella,Red,Red compact travel umbrella,0,7.0,440,0
+LF-1609,2026-06-04,Friday,Evening (5PM-9PM),Science Hall,Books/Notes,Black,Black textbook information systems,1,1.3,516,0
+LF-1610,2026-05-26,Tuesday,Morning (7AM-12PM),Main Library,Books/Notes,Black,Black textbook information systems,0,7.3,1184,0
+LF-1611,2026-04-11,Saturday,Morning (7AM-12PM),Science Hall,Electronics,Black,Black flash drive 64gb,0,11.2,1946,0
+LF-1612,2026-03-06,Monday,Afternoon (12PM-5PM),Student Center,ID/Wallet,Gray,Gray leather bi-fold wallet with cash,1,0.5,663,0
+LF-1613,2026-06-14,Friday,Afternoon (12PM-5PM),Gymnasium,Electronics,Gray,Gray iphone charger cable and adapter,0,12.3,6952,0
+LF-1614,2026-05-11,Monday,Morning (7AM-12PM),Main Library,Books/Notes,Red,Red spiral notebook data structures,1,13.4,627,1
+LF-1615,2026-03-23,Tuesday,Afternoon (12PM-5PM),Cafeteria,Tumbler/Bottle,Red,Red clear plastic sports water bottle,0,9.7,1441,0
+LF-1616,2026-03-30,Monday,Afternoon (12PM-5PM),Cafeteria,Umbrella,White,White large golf umbrella,0,2.4,555,0
+LF-1617,2026-04-08,Monday,Afternoon (12PM-5PM),Cafeteria,Tumbler/Bottle,Black,Black clear plastic sports water bottle,1,0.9,689,1
+LF-1618,2026-05-12,Tuesday,Evening (5PM-9PM),Engineering Building,Clothing/Bag,Blue,Blue zip-up hoodie jacket,0,12.1,472,1
+LF-1619,2026-01-18,Monday,Evening (5PM-9PM),Gymnasium,Keys,Gray,Gray car key fob and padlock key,0,14.0,68,0
+LF-1620,2026-01-31,Thursday,Afternoon (12PM-5PM),Cafeteria,ID/Wallet,Silver,Silver coin pouch with transit card,1,16.7,1971,1
+LF-1621,2026-05-20,Tuesday,Morning (7AM-12PM),Engineering Building,Electronics,White,White iphone charger cable and adapter,0,1.0,14620,0
+LF-1622,2026-05-19,Wednesday,Afternoon (12PM-5PM),Main Library,Clothing/Bag,Blue,Blue canvas tote bag,0,2.7,794,1
+LF-1623,2026-01-07,Monday,Evening (5PM-9PM),Engineering Building,Books/Notes,Green,Green binder with printed handouts,0,0.7,444,1
+LF-1624,2026-03-12,Thursday,Afternoon (12PM-5PM),Cafeteria,Tumbler/Bottle,Black,Black insulated stainless steel tumbler,0,14.4,1396,0
+LF-1625,2026-05-02,Wednesday,Afternoon (12PM-5PM),Main Library,ID/Wallet,Green,Green student university id card with lanyard,1,14.0,1907,1
+LF-1626,2026-02-14,Tuesday,Afternoon (12PM-5PM),Main Library,ID/Wallet,White,White cardholder with library card,1,13.8,1968,1
+LF-1627,2026-02-05,Friday,Evening (5PM-9PM),Engineering Building,Clothing/Bag,White,White zip-up hoodie jacket,0,3.2,1530,0
+LF-1628,2026-06-16,Tuesday,Evening (5PM-9PM),Engineering Building,Keys,Red,Red dorm room key with keychain,0,8.8,180,0
+LF-1629,2026-05-27,Saturday,Morning (7AM-12PM),Engineering Building,Tumbler/Bottle,Gray,Gray hydroflask style bottle with stickers,1,1.6,529,1
+LF-1630,2026-04-09,Thursday,Evening (5PM-9PM),Main Library,Tumbler/Bottle,Black,Black clear plastic sports water bottle,1,34.8,981,0
+LF-1631,2026-02-13,Thursday,Afternoon (12PM-5PM),Gymnasium,Electronics,Green,Green black powerbank 10000mah,0,1.0,12042,0
+LF-1632,2026-03-04,Wednesday,Afternoon (12PM-5PM),Main Library,ID/Wallet,Silver,Silver cardholder with library card,1,10.4,1966,0
+LF-1633,2026-06-17,Thursday,Morning (7AM-12PM),Cafeteria,Tumbler/Bottle,White,White insulated stainless steel tumbler,1,10.3,633,1
+LF-1634,2026-01-17,Thursday,Morning (7AM-12PM),Main Library,Tumbler/Bottle,Green,Green insulated stainless steel tumbler,1,8.8,1241,1
+LF-1635,2026-02-21,Monday,Morning (7AM-12PM),Student Center,Umbrella,Gray,Gray large golf umbrella,0,2.5,236,1
+LF-1636,2026-03-05,Tuesday,Evening (5PM-9PM),Science Hall,Tumbler/Bottle,Silver,Silver clear plastic sports water bottle,0,8.8,337,0
+LF-1637,2026-02-01,Wednesday,Afternoon (12PM-5PM),Student Center,Clothing/Bag,Green,Green black backpack with pencil case,0,0.6,1838,0
+LF-1638,2026-02-03,Thursday,Morning (7AM-12PM),Science Hall,Clothing/Bag,Gray,Gray canvas tote bag,1,0.7,1994,1
+LF-1639,2026-04-11,Tuesday,Evening (5PM-9PM),Engineering Building,Tumbler/Bottle,Black,Black clear plastic sports water bottle,0,6.2,416,0
+LF-1640,2026-06-13,Tuesday,Afternoon (12PM-5PM),Cafeteria,Electronics,Black,Black scientific calculator casio,0,8.0,1065,1
+LF-1641,2026-06-16,Friday,Morning (7AM-12PM),Main Library,Books/Notes,Gray,Gray binder with printed handouts,0,1.9,481,0
+LF-1642,2026-06-18,Wednesday,Evening (5PM-9PM),Main Library,Tumbler/Bottle,Green,Green clear plastic sports water bottle,0,1.3,1189,0
+LF-1643,2026-04-28,Monday,Morning (7AM-12PM),Student Center,Clothing/Bag,Silver,Silver black backpack with pencil case,1,0.8,1099,1
+LF-1644,2026-06-19,Tuesday,Morning (7AM-12PM),Student Center,Clothing/Bag,Silver,Silver prescription eyeglasses in case,0,2.9,2340,1
+LF-1645,2026-06-08,Wednesday,Afternoon (12PM-5PM),Cafeteria,Electronics,Gray,Gray scientific calculator casio,0,8.4,9922,1
+LF-1646,2026-05-11,Thursday,Afternoon (12PM-5PM),Gymnasium,Tumbler/Bottle,Gray,Gray insulated stainless steel tumbler,0,4.5,1386,0
+LF-1647,2026-02-22,Monday,Morning (7AM-12PM),Main Library,Clothing/Bag,Gray,Gray prescription eyeglasses in case,0,4.6,2092,0
+LF-1648,2026-05-13,Wednesday,Morning (7AM-12PM),Main Library,Tumbler/Bottle,White,White insulated stainless steel tumbler,0,6.8,615,1
+LF-1649,2026-01-28,Thursday,Morning (7AM-12PM),Main Library,Tumbler/Bottle,Green,Green hydroflask style bottle with stickers,0,2.9,1101,1
+LF-1650,2026-06-17,Monday,Afternoon (12PM-5PM),Student Center,ID/Wallet,Black,Black student university id card with lanyard,1,1.6,1563,1
+LF-1651,2026-06-20,Saturday,Afternoon (12PM-5PM),Main Library,Electronics,Silver,Silver scientific calculator casio,0,15.2,4690,1
+LF-1652,2026-05-09,Friday,Morning (7AM-12PM),Student Center,Books/Notes,Green,Green spiral notebook data structures,1,3.8,358,1
+LF-1653,2026-04-07,Monday,Morning (7AM-12PM),Student Center,Electronics,Blue,Blue wireless earbuds in charging case,1,10.3,4792,1
+LF-1654,2026-04-20,Monday,Morning (7AM-12PM),Student Center,Keys,Green,Green set of 3 brass keys on ring,1,2.4,298,1
+LF-1655,2026-05-25,Monday,Afternoon (12PM-5PM),Student Center,Electronics,Gray,Gray wireless earbuds in charging case,0,9.0,13792,0
+LF-1656,2026-02-25,Tuesday,Afternoon (12PM-5PM),Student Center,Umbrella,Green,Green foldable automatic umbrella,0,4.2,428,0
+LF-1657,2026-03-27,Friday,Morning (7AM-12PM),Cafeteria,ID/Wallet,Gray,Gray leather bi-fold wallet with cash,1,10.3,565,1
+LF-1658,2026-03-21,Monday,Afternoon (12PM-5PM),Main Library,Books/Notes,Black,Black spiral notebook data structures,1,0.8,161,1
+LF-1659,2026-06-28,Thursday,Morning (7AM-12PM),Main Library,Electronics,Gray,Gray wireless earbuds in charging case,0,3.5,6457,1
+LF-1660,2026-04-01,Wednesday,Morning (7AM-12PM),Main Library,Clothing/Bag,Gray,Gray canvas tote bag,0,4.1,1901,0
+LF-1661,2026-04-09,Thursday,Afternoon (12PM-5PM),Student Center,ID/Wallet,Gray,Gray leather bi-fold wallet with cash,1,5.1,1216,0
+LF-1662,2026-03-10,Friday,Afternoon (12PM-5PM),Gymnasium,ID/Wallet,Red,Red leather bi-fold wallet with cash,1,5.8,509,1
+LF-1663,2026-01-20,Monday,Evening (5PM-9PM),Main Library,Books/Notes,Silver,Silver binder with printed handouts,0,6.1,933,0
+LF-1664,2026-01-29,Thursday,Afternoon (12PM-5PM),Cafeteria,Electronics,Silver,Silver wireless earbuds in charging case,0,2.8,9094,0
+LF-1665,2026-03-31,Wednesday,Morning (7AM-12PM),Student Center,Keys,Blue,Blue set of 3 brass keys on ring,0,0.7,54,1
+LF-1666,2026-05-07,Saturday,Evening (5PM-9PM),Main Library,ID/Wallet,Silver,Silver leather bi-fold wallet with cash,1,2.5,1760,1
+LF-1667,2026-01-20,Monday,Evening (5PM-9PM),Science Hall,Clothing/Bag,Silver,Silver prescription eyeglasses in case,0,10.9,881,0
+LF-1668,2026-02-01,Monday,Afternoon (12PM-5PM),Engineering Building,Tumbler/Bottle,Gray,Gray hydroflask style bottle with stickers,0,17.2,253,0
+LF-1669,2026-05-22,Thursday,Afternoon (12PM-5PM),Gymnasium,Tumbler/Bottle,Black,Black clear plastic sports water bottle,1,2.1,540,1
+LF-1670,2026-03-25,Monday,Evening (5PM-9PM),Student Center,Electronics,White,White scientific calculator casio,0,2.9,5935,0
+LF-1671,2026-03-25,Tuesday,Afternoon (12PM-5PM),Main Library,Electronics,White,White black powerbank 10000mah,0,7.0,10081,0
+LF-1672,2026-01-29,Thursday,Afternoon (12PM-5PM),Main Library,Tumbler/Bottle,Blue,Blue hydroflask style bottle with stickers,0,2.8,769,0
+LF-1673,2026-02-26,Saturday,Evening (5PM-9PM),Student Center,Tumbler/Bottle,Silver,Silver hydroflask style bottle with stickers,0,1.9,320,0
+LF-1674,2026-02-10,Tuesday,Afternoon (12PM-5PM),Cafeteria,Umbrella,Silver,Silver compact travel umbrella,0,7.3,467,0
+LF-1675,2026-05-12,Thursday,Evening (5PM-9PM),Engineering Building,Clothing/Bag,Gray,Gray zip-up hoodie jacket,0,23.5,1970,0
+LF-1676,2026-04-09,Thursday,Afternoon (12PM-5PM),Main Library,Tumbler/Bottle,Gray,Gray insulated stainless steel tumbler,0,0.6,1115,1
+LF-1677,2026-05-24,Monday,Morning (7AM-12PM),Main Library,Tumbler/Bottle,Gray,Gray clear plastic sports water bottle,0,2.9,338,0
+LF-1678,2026-04-17,Thursday,Afternoon (12PM-5PM),Engineering Building,ID/Wallet,Red,Red student university id card with lanyard,1,1.1,1888,1
+LF-1679,2026-04-01,Friday,Afternoon (12PM-5PM),Student Center,Keys,Red,Red set of 3 brass keys on ring,0,9.2,392,0
+LF-1680,2026-03-25,Tuesday,Evening (5PM-9PM),Student Center,Electronics,Red,Red wireless earbuds in charging case,1,1.2,4044,1
+LF-1681,2026-04-21,Saturday,Evening (5PM-9PM),Cafeteria,Tumbler/Bottle,Green,Green clear plastic sports water bottle,0,10.2,900,0
+LF-1682,2026-06-24,Tuesday,Morning (7AM-12PM),Main Library,Electronics,White,White flash drive 64gb,0,0.8,4217,0
+LF-1683,2026-05-16,Saturday,Evening (5PM-9PM),Gymnasium,Tumbler/Bottle,Silver,Silver hydroflask style bottle with stickers,1,5.0,1056,1
+LF-1684,2026-02-15,Saturday,Afternoon (12PM-5PM),Cafeteria,Tumbler/Bottle,Gray,Gray clear plastic sports water bottle,1,1.5,997,1
+LF-1685,2026-01-29,Wednesday,Morning (7AM-12PM),Main Library,Tumbler/Bottle,Blue,Blue clear plastic sports water bottle,0,5.8,888,0
+LF-1686,2026-06-23,Friday,Evening (5PM-9PM),Student Center,Keys,Green,Green set of 3 brass keys on ring,0,8.7,217,0
+LF-1687,2026-04-04,Friday,Afternoon (12PM-5PM),Gymnasium,Keys,Red,Red dorm room key with keychain,0,3.8,352,0
+LF-1688,2026-03-22,Monday,Afternoon (12PM-5PM),Main Library,Books/Notes,Silver,Silver spiral notebook data structures,0,4.3,583,0
+LF-1689,2026-03-07,Saturday,Morning (7AM-12PM),Student Center,Electronics,Silver,Silver flash drive 64gb,1,2.4,10771,1
+LF-1690,2026-04-02,Tuesday,Afternoon (12PM-5PM),Cafeteria,Electronics,White,White black powerbank 10000mah,0,2.3,13953,0
+LF-1691,2026-02-13,Friday,Evening (5PM-9PM),Engineering Building,Tumbler/Bottle,Black,Black insulated stainless steel tumbler,0,8.6,287,0
+LF-1692,2026-04-07,Saturday,Evening (5PM-9PM),Main Library,Books/Notes,White,White textbook information systems,0,4.9,1141,1
+LF-1693,2026-05-06,Friday,Afternoon (12PM-5PM),Cafeteria,Tumbler/Bottle,Green,Green clear plastic sports water bottle,0,1.2,875,1
+LF-1694,2026-02-24,Friday,Morning (7AM-12PM),Main Library,Books/Notes,White,White textbook information systems,0,2.5,772,1
+LF-1695,2026-06-23,Saturday,Afternoon (12PM-5PM),Student Center,Keys,White,White set of 3 brass keys on ring,0,9.8,100,0
+LF-1696,2026-01-12,Friday,Afternoon (12PM-5PM),Main Library,Electronics,Blue,Blue wireless earbuds in charging case,1,3.1,13248,1
+LF-1697,2026-02-26,Friday,Morning (7AM-12PM),Student Center,Umbrella,Black,Black compact travel umbrella,0,0.6,442,1
+LF-1698,2026-05-27,Thursday,Morning (7AM-12PM),Student Center,Umbrella,White,White foldable automatic umbrella,1,12.3,201,1
+LF-1699,2026-03-02,Monday,Afternoon (12PM-5PM),Admin Building,Tumbler/Bottle,White,White clear plastic sports water bottle,1,30.1,433,1
+LF-1700,2026-06-02,Friday,Evening (5PM-9PM),Science Hall,Tumbler/Bottle,Blue,Blue hydroflask style bottle with stickers,0,2.8,535,1
+LF-1701,2026-03-08,Monday,Afternoon (12PM-5PM),Main Library,ID/Wallet,Red,Red cardholder with library card,1,2.0,1718,1
+LF-1702,2026-05-02,Wednesday,Evening (5PM-9PM),Main Library,Books/Notes,Silver,Silver textbook information systems,1,8.5,430,1
+LF-1703,2026-03-19,Friday,Afternoon (12PM-5PM),Student Center,Clothing/Bag,Gray,Gray black backpack with pencil case,0,10.9,404,0
+LF-1704,2026-01-07,Monday,Evening (5PM-9PM),Gymnasium,Tumbler/Bottle,Blue,Blue insulated stainless steel tumbler,1,2.1,609,0
+LF-1705,2026-02-08,Friday,Evening (5PM-9PM),Gymnasium,Electronics,Black,Black flash drive 64gb,0,2.5,8937,0
+LF-1706,2026-02-21,Wednesday,Afternoon (12PM-5PM),Gymnasium,Keys,Gray,Gray set of 3 brass keys on ring,0,3.4,490,1
+LF-1707,2026-05-18,Wednesday,Morning (7AM-12PM),Main Library,Umbrella,Red,Red large golf umbrella,0,2.1,281,0
+LF-1708,2026-03-11,Saturday,Evening (5PM-9PM),Main Library,Books/Notes,Blue,Blue spiral notebook data structures,1,1.6,125,1
+LF-1709,2026-02-23,Wednesday,Afternoon (12PM-5PM),Main Library,Electronics,Red,Red iphone charger cable and adapter,1,3.6,7242,1
+LF-1710,2026-03-31,Saturday,Afternoon (12PM-5PM),Engineering Building,Umbrella,Gray,Gray large golf umbrella,1,1.7,502,1
+LF-1711,2026-04-05,Thursday,Evening (5PM-9PM),Engineering Building,Tumbler/Bottle,Red,Red insulated stainless steel tumbler,0,4.2,1223,0
+LF-1712,2026-06-18,Friday,Afternoon (12PM-5PM),Gymnasium,Umbrella,Blue,Blue large golf umbrella,0,8.1,552,0
+LF-1713,2026-03-19,Friday,Morning (7AM-12PM),Science Hall,Umbrella,Blue,Blue large golf umbrella,1,3.5,270,1
+LF-1714,2026-04-29,Saturday,Afternoon (12PM-5PM),Main Library,Tumbler/Bottle,Red,Red hydroflask style bottle with stickers,0,1.3,822,1
+LF-1715,2026-04-16,Friday,Evening (5PM-9PM),Main Library,Tumbler/Bottle,Silver,Silver clear plastic sports water bottle,0,7.9,701,1
+LF-1716,2026-02-19,Saturday,Afternoon (12PM-5PM),Student Center,Electronics,White,White black powerbank 10000mah,0,2.3,4455,1
+LF-1717,2026-04-20,Wednesday,Morning (7AM-12PM),Engineering Building,Clothing/Bag,Green,Green prescription eyeglasses in case,1,5.1,531,0
+LF-1718,2026-06-13,Friday,Morning (7AM-12PM),Gymnasium,Tumbler/Bottle,Silver,Silver insulated stainless steel tumbler,0,0.6,508,0
+LF-1719,2026-01-24,Tuesday,Afternoon (12PM-5PM),Main Library,Umbrella,Red,Red compact travel umbrella,0,1.3,577,0
+LF-1720,2026-06-20,Tuesday,Morning (7AM-12PM),Student Center,Books/Notes,Red,Red textbook information systems,0,6.1,388,0
+LF-1721,2026-03-07,Saturday,Morning (7AM-12PM),Main Library,Clothing/Bag,Green,Green black backpack with pencil case,0,6.8,995,0
+LF-1722,2026-01-09,Friday,Afternoon (12PM-5PM),Cafeteria,Umbrella,White,White compact travel umbrella,0,9.7,274,1
+LF-1723,2026-06-18,Monday,Afternoon (12PM-5PM),Science Hall,ID/Wallet,White,White cardholder with library card,1,0.9,1465,0
+LF-1724,2026-04-01,Wednesday,Afternoon (12PM-5PM),Main Library,Tumbler/Bottle,Blue,Blue clear plastic sports water bottle,0,9.7,725,0
+LF-1725,2026-04-27,Thursday,Morning (7AM-12PM),Engineering Building,Clothing/Bag,Gray,Gray prescription eyeglasses in case,1,15.4,1290,1
+LF-1726,2026-03-01,Monday,Morning (7AM-12PM),Science Hall,Electronics,Green,Green flash drive 64gb,0,3.1,9067,1
+LF-1727,2026-02-14,Monday,Morning (7AM-12PM),Student Center,Clothing/Bag,Green,Green black backpack with pencil case,0,5.0,1608,0
+LF-1728,2026-01-17,Saturday,Morning (7AM-12PM),Main Library,ID/Wallet,Green,Green coin pouch with transit card,1,2.0,865,1
+LF-1729,2026-04-17,Wednesday,Evening (5PM-9PM),Engineering Building,Electronics,White,White black powerbank 10000mah,0,4.7,1438,0
+LF-1730,2026-01-26,Saturday,Afternoon (12PM-5PM),Main Library,Tumbler/Bottle,Red,Red insulated stainless steel tumbler,1,13.9,745,0
+LF-1731,2026-03-13,Friday,Afternoon (12PM-5PM),Gymnasium,ID/Wallet,Gray,Gray coin pouch with transit card,1,26.6,1092,1
+LF-1732,2026-06-19,Tuesday,Morning (7AM-12PM),Main Library,Tumbler/Bottle,Gray,Gray clear plastic sports water bottle,0,1.8,449,0
+LF-1733,2026-06-26,Thursday,Morning (7AM-12PM),Student Center,Clothing/Bag,White,White canvas tote bag,0,3.5,1970,1
+LF-1734,2026-05-16,Wednesday,Afternoon (12PM-5PM),Cafeteria,Tumbler/Bottle,Gray,Gray clear plastic sports water bottle,1,7.7,1017,0
+LF-1735,2026-01-24,Friday,Morning (7AM-12PM),Student Center,Clothing/Bag,White,White prescription eyeglasses in case,0,1.2,845,0
+LF-1736,2026-05-22,Saturday,Evening (5PM-9PM),Main Library,Electronics,Black,Black scientific calculator casio,1,0.8,4864,1
+LF-1737,2026-01-30,Thursday,Afternoon (12PM-5PM),Main Library,Books/Notes,Silver,Silver spiral notebook data structures,0,3.4,211,1
+LF-1738,2026-06-29,Tuesday,Morning (7AM-12PM),Main Library,Tumbler/Bottle,White,White clear plastic sports water bottle,0,5.7,595,0
+LF-1739,2026-05-03,Tuesday,Afternoon (12PM-5PM),Student Center,Tumbler/Bottle,White,White clear plastic sports water bottle,0,18.9,1361,0
+LF-1740,2026-03-15,Saturday,Afternoon (12PM-5PM),Student Center,Books/Notes,Gray,Gray spiral notebook data structures,1,1.8,575,1
+LF-1741,2026-05-25,Monday,Morning (7AM-12PM),Main Library,Tumbler/Bottle,Gray,Gray clear plastic sports water bottle,0,8.9,863,0
+LF-1742,2026-05-12,Wednesday,Afternoon (12PM-5PM),Student Center,Books/Notes,Black,Black spiral notebook data structures,0,8.4,543,0
+LF-1743,2026-06-20,Friday,Afternoon (12PM-5PM),Main Library,Electronics,Black,Black scientific calculator casio,0,15.0,2419,1
+LF-1744,2026-06-28,Monday,Afternoon (12PM-5PM),Cafeteria,ID/Wallet,White,White coin pouch with transit card,1,10.5,1756,0
+LF-1745,2026-06-19,Saturday,Evening (5PM-9PM),Student Center,Electronics,Red,Red scientific calculator casio,0,17.2,4191,0
+LF-1746,2026-06-24,Tuesday,Evening (5PM-9PM),Admin Building,ID/Wallet,Gray,Gray coin pouch with transit card,1,18.5,167,1
+LF-1747,2026-05-09,Tuesday,Afternoon (12PM-5PM),Cafeteria,ID/Wallet,Red,Red coin pouch with transit card,1,5.1,680,1
+LF-1748,2026-05-30,Tuesday,Morning (7AM-12PM),Gymnasium,Keys,Blue,Blue set of 3 brass keys on ring,0,6.6,354,0
+LF-1749,2026-02-01,Thursday,Morning (7AM-12PM),Science Hall,Keys,Silver,Silver dorm room key with keychain,0,12.0,184,0
+LF-1750,2026-02-07,Friday,Afternoon (12PM-5PM),Cafeteria,Tumbler/Bottle,Blue,Blue hydroflask style bottle with stickers,0,16.9,392,0
+LF-1751,2026-06-08,Friday,Morning (7AM-12PM),Student Center,Tumbler/Bottle,Black,Black insulated stainless steel tumbler,0,10.6,939,0
+LF-1752,2026-03-31,Saturday,Morning (7AM-12PM),Gymnasium,Tumbler/Bottle,Black,Black insulated stainless steel tumbler,0,13.1,917,0
+LF-1753,2026-04-13,Monday,Evening (5PM-9PM),Cafeteria,Tumbler/Bottle,Black,Black insulated stainless steel tumbler,1,3.6,1197,1
+LF-1754,2026-06-29,Wednesday,Afternoon (12PM-5PM),Student Center,Books/Notes,Silver,Silver textbook information systems,0,4.9,508,0
+LF-1755,2026-05-30,Thursday,Morning (7AM-12PM),Main Library,Books/Notes,Silver,Silver binder with printed handouts,0,1.3,441,1
+LF-1756,2026-02-11,Friday,Afternoon (12PM-5PM),Student Center,Books/Notes,White,White binder with printed handouts,0,11.2,530,0
+LF-1757,2026-03-09,Friday,Morning (7AM-12PM),Main Library,Books/Notes,Gray,Gray textbook information systems,0,2.9,822,1
+LF-1758,2026-03-25,Friday,Afternoon (12PM-5PM),Student Center,ID/Wallet,Gray,Gray leather bi-fold wallet with cash,1,7.0,945,0
+LF-1759,2026-06-27,Saturday,Morning (7AM-12PM),Student Center,Keys,Black,Black set of 3 brass keys on ring,0,11.5,91,0
+LF-1760,2026-05-12,Saturday,Morning (7AM-12PM),Student Center,Electronics,Black,Black iphone charger cable and adapter,0,0.6,4662,1
+LF-1761,2026-03-26,Wednesday,Morning (7AM-12PM),Main Library,Umbrella,Red,Red compact travel umbrella,1,3.1,329,1
+LF-1762,2026-05-26,Thursday,Evening (5PM-9PM),Science Hall,Books/Notes,Blue,Blue textbook information systems,0,4.6,692,1
+LF-1763,2026-05-21,Monday,Evening (5PM-9PM),Science Hall,Clothing/Bag,Silver,Silver prescription eyeglasses in case,0,1.4,2312,0
+LF-1764,2026-01-12,Thursday,Evening (5PM-9PM),Cafeteria,Electronics,Black,Black iphone charger cable and adapter,0,3.5,7718,1
+LF-1765,2026-06-29,Monday,Morning (7AM-12PM),Cafeteria,ID/Wallet,Green,Green student university id card with lanyard,1,7.9,863,1
+LF-1766,2026-06-08,Friday,Evening (5PM-9PM),Engineering Building,ID/Wallet,Red,Red student university id card with lanyard,1,1.0,1166,1
+LF-1767,2026-04-05,Tuesday,Morning (7AM-12PM),Admin Building,Clothing/Bag,Gray,Gray black backpack with pencil case,0,15.1,912,0
+LF-1768,2026-05-22,Saturday,Morning (7AM-12PM),Engineering Building,Clothing/Bag,Silver,Silver canvas tote bag,0,1.3,1002,1
+LF-1769,2026-04-16,Thursday,Afternoon (12PM-5PM),Main Library,Electronics,White,White iphone charger cable and adapter,0,1.0,809,1
+LF-1770,2026-06-24,Tuesday,Afternoon (12PM-5PM),Gymnasium,Electronics,Gray,Gray black powerbank 10000mah,0,25.4,4620,0
+LF-1771,2026-01-27,Friday,Afternoon (12PM-5PM),Cafeteria,ID/Wallet,Green,Green coin pouch with transit card,1,8.3,863,1
+LF-1772,2026-05-04,Thursday,Evening (5PM-9PM),Admin Building,Books/Notes,Black,Black textbook information systems,0,1.4,875,0
+LF-1773,2026-01-13,Friday,Afternoon (12PM-5PM),Gymnasium,ID/Wallet,Silver,Silver coin pouch with transit card,1,7.0,597,0
+LF-1774,2026-02-18,Friday,Afternoon (12PM-5PM),Cafeteria,Umbrella,Gray,Gray large golf umbrella,0,8.2,379,0
+LF-1775,2026-02-18,Monday,Morning (7AM-12PM),Cafeteria,Umbrella,White,White compact travel umbrella,0,1.2,165,0
+LF-1776,2026-04-24,Saturday,Afternoon (12PM-5PM),Main Library,Tumbler/Bottle,Blue,Blue hydroflask style bottle with stickers,1,4.2,793,1
+LF-1777,2026-03-29,Tuesday,Afternoon (12PM-5PM),Student Center,Clothing/Bag,Black,Black black backpack with pencil case,1,1.5,2044,1
+LF-1778,2026-04-06,Saturday,Morning (7AM-12PM),Student Center,ID/Wallet,Green,Green cardholder with library card,1,2.3,1551,1
+LF-1779,2026-03-23,Friday,Afternoon (12PM-5PM),Student Center,Umbrella,Black,Black compact travel umbrella,0,1.0,306,0
+LF-1780,2026-02-20,Wednesday,Afternoon (12PM-5PM),Cafeteria,Electronics,Red,Red flash drive 64gb,0,3.1,6303,0
+LF-1781,2026-01-12,Saturday,Afternoon (12PM-5PM),Cafeteria,ID/Wallet,Blue,Blue coin pouch with transit card,1,2.2,525,1
+LF-1782,2026-03-10,Saturday,Morning (7AM-12PM),Engineering Building,Umbrella,Green,Green large golf umbrella,0,0.6,342,1
+LF-1783,2026-01-22,Tuesday,Afternoon (12PM-5PM),Main Library,ID/Wallet,Gray,Gray cardholder with library card,1,8.6,838,1
+LF-1784,2026-04-24,Saturday,Evening (5PM-9PM),Student Center,Umbrella,Red,Red large golf umbrella,0,9.9,411,1
+LF-1785,2026-02-24,Tuesday,Afternoon (12PM-5PM),Science Hall,Books/Notes,Silver,Silver binder with printed handouts,0,0.6,1184,0
+LF-1786,2026-05-08,Friday,Evening (5PM-9PM),Main Library,Electronics,White,White scientific calculator casio,0,1.2,14004,0
+LF-1787,2026-03-09,Monday,Evening (5PM-9PM),Student Center,Clothing/Bag,White,White canvas tote bag,0,5.5,472,0
+LF-1788,2026-02-13,Tuesday,Afternoon (12PM-5PM),Cafeteria,ID/Wallet,Silver,Silver student university id card with lanyard,1,10.2,1840,1
+LF-1789,2026-01-14,Saturday,Evening (5PM-9PM),Student Center,Umbrella,Blue,Blue compact travel umbrella,0,9.7,370,1
+LF-1790,2026-06-23,Friday,Afternoon (12PM-5PM),Cafeteria,Clothing/Bag,Red,Red canvas tote bag,0,16.5,2305,1
+LF-1791,2026-04-09,Friday,Afternoon (12PM-5PM),Main Library,Electronics,Silver,Silver scientific calculator casio,0,7.7,5952,0
+LF-1792,2026-06-28,Saturday,Morning (7AM-12PM),Engineering Building,Electronics,Red,Red wireless earbuds in charging case,1,20.2,12749,1
+LF-1793,2026-01-14,Thursday,Evening (5PM-9PM),Gymnasium,Tumbler/Bottle,Red,Red hydroflask style bottle with stickers,1,3.6,827,1
+LF-1794,2026-04-14,Saturday,Afternoon (12PM-5PM),Student Center,Keys,Black,Black set of 3 brass keys on ring,0,3.8,390,1
+LF-1795,2026-03-05,Friday,Afternoon (12PM-5PM),Engineering Building,Umbrella,White,White compact travel umbrella,0,9.6,401,1
+LF-1796,2026-06-25,Thursday,Evening (5PM-9PM),Student Center,Tumbler/Bottle,Green,Green insulated stainless steel tumbler,0,3.9,528,1
+LF-1797,2026-04-16,Tuesday,Evening (5PM-9PM),Engineering Building,Books/Notes,Green,Green spiral notebook data structures,0,6.7,999,0
+LF-1798,2026-06-20,Monday,Evening (5PM-9PM),Main Library,Electronics,Black,Black black powerbank 10000mah,0,0.5,9084,0
+LF-1799,2026-03-03,Monday,Afternoon (12PM-5PM),Main Library,Books/Notes,White,White textbook information systems,0,10.0,967,0
+LF-1800,2026-03-05,Thursday,Afternoon (12PM-5PM),Student Center,Electronics,Black,Black iphone charger cable and adapter,1,1.9,13587,1
+LF-1801,2026-05-25,Wednesday,Morning (7AM-12PM),Science Hall,Electronics,Red,Red scientific calculator casio,1,9.5,12939,1
+LF-1802,2026-03-24,Thursday,Morning (7AM-12PM),Admin Building,Tumbler/Bottle,Green,Green hydroflask style bottle with stickers,1,1.0,364,1
+LF-1803,2026-02-01,Saturday,Morning (7AM-12PM),Engineering Building,ID/Wallet,Green,Green coin pouch with transit card,1,1.8,1792,1
+LF-1804,2026-03-08,Saturday,Morning (7AM-12PM),Main Library,Clothing/Bag,White,White zip-up hoodie jacket,0,2.2,473,1
+LF-1805,2026-06-19,Wednesday,Evening (5PM-9PM),Main Library,ID/Wallet,Black,Black leather bi-fold wallet with cash,1,4.7,1068,0
+LF-1806,2026-03-22,Saturday,Afternoon (12PM-5PM),Gymnasium,Tumbler/Bottle,White,White clear plastic sports water bottle,0,4.9,443,0
+LF-1807,2026-06-11,Tuesday,Afternoon (12PM-5PM),Student Center,Tumbler/Bottle,Black,Black insulated stainless steel tumbler,1,1.9,414,1
+LF-1808,2026-02-21,Saturday,Afternoon (12PM-5PM),Student Center,ID/Wallet,White,White coin pouch with transit card,1,2.0,691,1
+LF-1809,2026-02-05,Thursday,Afternoon (12PM-5PM),Cafeteria,Electronics,Blue,Blue black powerbank 10000mah,0,1.1,10669,0
+LF-1810,2026-04-22,Saturday,Morning (7AM-12PM),Student Center,ID/Wallet,Red,Red coin pouch with transit card,1,1.6,1091,1
+LF-1811,2026-02-21,Friday,Afternoon (12PM-5PM),Main Library,Electronics,White,White wireless earbuds in charging case,1,4.9,9132,1
+LF-1812,2026-02-18,Monday,Morning (7AM-12PM),Science Hall,Umbrella,Gray,Gray compact travel umbrella,1,0.5,367,0
+LF-1813,2026-04-25,Thursday,Morning (7AM-12PM),Cafeteria,ID/Wallet,White,White leather bi-fold wallet with cash,1,2.5,411,1
+LF-1814,2026-06-08,Tuesday,Evening (5PM-9PM),Science Hall,Tumbler/Bottle,Red,Red clear plastic sports water bottle,0,4.0,644,0
+LF-1815,2026-04-19,Thursday,Afternoon (12PM-5PM),Student Center,ID/Wallet,Red,Red student university id card with lanyard,1,8.5,1061,0
+LF-1816,2026-05-02,Wednesday,Afternoon (12PM-5PM),Student Center,Umbrella,Blue,Blue foldable automatic umbrella,0,18.5,489,0
+LF-1817,2026-03-02,Saturday,Afternoon (12PM-5PM),Engineering Building,Clothing/Bag,Gray,Gray black backpack with pencil case,0,2.9,1219,0
+LF-1818,2026-03-20,Thursday,Evening (5PM-9PM),Student Center,Clothing/Bag,Blue,Blue canvas tote bag,1,6.1,1903,0
+LF-1819,2026-01-12,Tuesday,Afternoon (12PM-5PM),Cafeteria,Tumbler/Bottle,Silver,Silver hydroflask style bottle with stickers,0,3.7,444,1
+LF-1820,2026-03-28,Wednesday,Afternoon (12PM-5PM),Engineering Building,Clothing/Bag,Gray,Gray prescription eyeglasses in case,0,2.5,2091,0
+LF-1821,2026-06-16,Friday,Afternoon (12PM-5PM),Science Hall,Electronics,Green,Green wireless earbuds in charging case,0,1.4,6198,1
+LF-1822,2026-05-29,Friday,Evening (5PM-9PM),Main Library,Tumbler/Bottle,Red,Red insulated stainless steel tumbler,0,4.3,1387,0
+LF-1823,2026-06-26,Friday,Evening (5PM-9PM),Engineering Building,ID/Wallet,Blue,Blue coin pouch with transit card,1,2.1,1296,1
+LF-1824,2026-01-19,Saturday,Afternoon (12PM-5PM),Gymnasium,Tumbler/Bottle,Silver,Silver clear plastic sports water bottle,1,1.9,842,1
+LF-1825,2026-04-24,Monday,Morning (7AM-12PM),Cafeteria,Tumbler/Bottle,Blue,Blue clear plastic sports water bottle,1,1.2,1262,0
+LF-1826,2026-03-31,Monday,Afternoon (12PM-5PM),Admin Building,Clothing/Bag,Black,Black prescription eyeglasses in case,1,1.6,2025,1
+LF-1827,2026-02-12,Wednesday,Morning (7AM-12PM),Student Center,Clothing/Bag,Silver,Silver black backpack with pencil case,0,4.2,1956,1
+LF-1828,2026-06-22,Friday,Evening (5PM-9PM),Cafeteria,Umbrella,Red,Red foldable automatic umbrella,1,2.2,162,0
+LF-1829,2026-07-01,Saturday,Morning (7AM-12PM),Student Center,Electronics,Red,Red wireless earbuds in charging case,0,0.9,10234,0
+LF-1830,2026-02-08,Tuesday,Morning (7AM-12PM),Engineering Building,Electronics,Gray,Gray scientific calculator casio,1,2.5,4647,1
+LF-1831,2026-01-12,Thursday,Evening (5PM-9PM),Science Hall,Electronics,White,White iphone charger cable and adapter,0,4.4,1059,0
+LF-1832,2026-04-29,Monday,Evening (5PM-9PM),Student Center,ID/Wallet,Black,Black student university id card with lanyard,1,4.4,536,1
+LF-1833,2026-02-21,Saturday,Morning (7AM-12PM),Student Center,ID/Wallet,Gray,Gray student university id card with lanyard,1,4.6,135,0
+LF-1834,2026-07-03,Friday,Morning (7AM-12PM),Student Center,Umbrella,White,White large golf umbrella,0,2.2,253,0
+LF-1835,2026-04-20,Tuesday,Evening (5PM-9PM),Admin Building,Keys,Green,Green car key fob and padlock key,0,9.7,78,1
+LF-1836,2026-06-28,Saturday,Afternoon (12PM-5PM),Cafeteria,Clothing/Bag,White,White zip-up hoodie jacket,0,7.9,592,0
+LF-1837,2026-01-10,Thursday,Morning (7AM-12PM),Student Center,Keys,Silver,Silver set of 3 brass keys on ring,0,3.8,349,1
+LF-1838,2026-01-13,Friday,Afternoon (12PM-5PM),Engineering Building,Electronics,Silver,Silver wireless earbuds in charging case,0,0.6,14309,0
+LF-1839,2026-04-15,Wednesday,Afternoon (12PM-5PM),Main Library,Tumbler/Bottle,Gray,Gray insulated stainless steel tumbler,1,7.4,1192,1
+LF-1840,2026-06-02,Saturday,Afternoon (12PM-5PM),Student Center,ID/Wallet,Red,Red leather bi-fold wallet with cash,1,6.2,541,1
+LF-1841,2026-04-01,Tuesday,Afternoon (12PM-5PM),Student Center,Umbrella,Gray,Gray compact travel umbrella,0,8.8,411,0
+LF-1842,2026-01-19,Friday,Evening (5PM-9PM),Engineering Building,Keys,Gray,Gray car key fob and padlock key,0,4.5,269,1
+LF-1843,2026-02-21,Saturday,Evening (5PM-9PM),Science Hall,Clothing/Bag,Green,Green zip-up hoodie jacket,1,8.0,1917,1
+LF-1844,2026-04-17,Tuesday,Afternoon (12PM-5PM),Main Library,Umbrella,Red,Red foldable automatic umbrella,1,9.9,227,1
+LF-1845,2026-02-23,Thursday,Afternoon (12PM-5PM),Main Library,Books/Notes,White,White spiral notebook data structures,1,6.2,950,0
+LF-1846,2026-02-04,Saturday,Evening (5PM-9PM),Admin Building,Umbrella,Green,Green compact travel umbrella,1,5.5,469,1
+LF-1847,2026-06-11,Thursday,Morning (7AM-12PM),Student Center,Umbrella,Silver,Silver large golf umbrella,0,4.3,251,0
+LF-1848,2026-01-19,Monday,Evening (5PM-9PM),Science Hall,Clothing/Bag,Black,Black canvas tote bag,0,4.1,305,0
+LF-1849,2026-06-16,Tuesday,Afternoon (12PM-5PM),Main Library,Tumbler/Bottle,White,White hydroflask style bottle with stickers,1,10.0,1223,0
+LF-1850,2026-06-05,Thursday,Afternoon (12PM-5PM),Gymnasium,Electronics,Gray,Gray iphone charger cable and adapter,0,5.2,6021,1
+LF-1851,2026-02-13,Thursday,Afternoon (12PM-5PM),Engineering Building,Electronics,Black,Black iphone charger cable and adapter,1,1.8,3477,1
+LF-1852,2026-06-16,Friday,Evening (5PM-9PM),Main Library,Books/Notes,Black,Black binder with printed handouts,1,17.2,1146,1
+LF-1853,2026-03-25,Friday,Afternoon (12PM-5PM),Main Library,Tumbler/Bottle,Black,Black clear plastic sports water bottle,1,3.0,1070,0
+LF-1854,2026-04-12,Tuesday,Morning (7AM-12PM),Engineering Building,Tumbler/Bottle,Green,Green hydroflask style bottle with stickers,0,2.5,1138,0
+LF-1855,2026-01-14,Monday,Afternoon (12PM-5PM),Main Library,ID/Wallet,Green,Green cardholder with library card,1,4.4,1977,0
+LF-1856,2026-04-25,Friday,Afternoon (12PM-5PM),Gymnasium,Tumbler/Bottle,Green,Green clear plastic sports water bottle,1,5.0,341,0
+LF-1857,2026-05-31,Saturday,Morning (7AM-12PM),Main Library,Electronics,Blue,Blue flash drive 64gb,0,11.5,4780,0
+LF-1858,2026-02-15,Friday,Afternoon (12PM-5PM),Cafeteria,ID/Wallet,Green,Green student university id card with lanyard,1,6.1,285,1
+LF-1859,2026-02-27,Wednesday,Afternoon (12PM-5PM),Main Library,Books/Notes,Green,Green textbook information systems,0,4.8,1182,1
+LF-1860,2026-06-26,Friday,Afternoon (12PM-5PM),Cafeteria,ID/Wallet,Black,Black student university id card with lanyard,1,13.3,819,1
+LF-1861,2026-03-30,Monday,Morning (7AM-12PM),Student Center,Clothing/Bag,White,White canvas tote bag,0,5.2,1969,0
+LF-1862,2026-07-03,Wednesday,Evening (5PM-9PM),Student Center,ID/Wallet,Green,Green leather bi-fold wallet with cash,1,0.9,1153,0
+LF-1863,2026-06-02,Monday,Morning (7AM-12PM),Student Center,Keys,Black,Black car key fob and padlock key,1,5.5,250,1
+LF-1864,2026-06-01,Saturday,Morning (7AM-12PM),Gymnasium,ID/Wallet,Red,Red student university id card with lanyard,1,4.3,574,0
+LF-1865,2026-04-12,Saturday,Evening (5PM-9PM),Main Library,Electronics,White,White black powerbank 10000mah,0,5.0,11442,0
+LF-1866,2026-02-25,Wednesday,Afternoon (12PM-5PM),Student Center,Books/Notes,Red,Red spiral notebook data structures,0,1.3,170,1
+LF-1867,2026-05-18,Friday,Morning (7AM-12PM),Engineering Building,ID/Wallet,Green,Green leather bi-fold wallet with cash,1,2.0,1866,1
+LF-1868,2026-04-12,Thursday,Morning (7AM-12PM),Main Library,ID/Wallet,Blue,Blue student university id card with lanyard,1,0.9,1613,1
+LF-1869,2026-02-01,Saturday,Afternoon (12PM-5PM),Student Center,Clothing/Bag,Gray,Gray canvas tote bag,0,7.1,391,0
+LF-1870,2026-01-16,Thursday,Morning (7AM-12PM),Gymnasium,Electronics,Green,Green wireless earbuds in charging case,1,6.2,5827,1
+LF-1871,2026-05-28,Friday,Evening (5PM-9PM),Engineering Building,Keys,White,White car key fob and padlock key,0,11.8,92,0
+LF-1872,2026-02-25,Saturday,Afternoon (12PM-5PM),Engineering Building,Keys,Black,Black car key fob and padlock key,0,4.2,301,0
+LF-1873,2026-03-16,Tuesday,Morning (7AM-12PM),Engineering Building,ID/Wallet,Green,Green cardholder with library card,1,4.3,116,1
+LF-1874,2026-02-13,Monday,Afternoon (12PM-5PM),Main Library,Electronics,Silver,Silver scientific calculator casio,0,1.0,2746,1
+LF-1875,2026-03-05,Wednesday,Morning (7AM-12PM),Student Center,Electronics,White,White wireless earbuds in charging case,1,8.4,12228,1
+LF-1876,2026-03-07,Saturday,Evening (5PM-9PM),Cafeteria,Electronics,Gray,Gray black powerbank 10000mah,0,0.9,4307,1
+LF-1877,2026-01-18,Tuesday,Afternoon (12PM-5PM),Main Library,Tumbler/Bottle,Silver,Silver clear plastic sports water bottle,0,1.2,429,1
+LF-1878,2026-03-16,Tuesday,Evening (5PM-9PM),Student Center,Umbrella,Green,Green compact travel umbrella,0,1.1,439,1
+LF-1879,2026-03-29,Thursday,Afternoon (12PM-5PM),Student Center,Books/Notes,Gray,Gray binder with printed handouts,0,3.2,663,1
+LF-1880,2026-05-29,Wednesday,Morning (7AM-12PM),Main Library,Books/Notes,Green,Green textbook information systems,0,12.6,301,1
+LF-1881,2026-02-10,Saturday,Morning (7AM-12PM),Engineering Building,Books/Notes,Silver,Silver binder with printed handouts,0,7.9,291,0
+LF-1882,2026-01-20,Wednesday,Afternoon (12PM-5PM),Student Center,ID/Wallet,Black,Black student university id card with lanyard,1,4.6,904,1
+LF-1883,2026-01-25,Tuesday,Afternoon (12PM-5PM),Main Library,ID/Wallet,White,White leather bi-fold wallet with cash,1,15.4,1838,1
+LF-1884,2026-02-04,Friday,Afternoon (12PM-5PM),Gymnasium,Tumbler/Bottle,Silver,Silver clear plastic sports water bottle,0,1.8,1405,0
+LF-1885,2026-05-01,Wednesday,Afternoon (12PM-5PM),Student Center,Umbrella,Blue,Blue compact travel umbrella,0,2.8,427,0
+LF-1886,2026-02-18,Tuesday,Afternoon (12PM-5PM),Main Library,ID/Wallet,Silver,Silver leather bi-fold wallet with cash,1,19.1,748,1
+LF-1887,2026-05-06,Friday,Afternoon (12PM-5PM),Gymnasium,Tumbler/Bottle,Gray,Gray clear plastic sports water bottle,0,2.3,597,0
+LF-1888,2026-01-09,Saturday,Afternoon (12PM-5PM),Engineering Building,Books/Notes,Red,Red spiral notebook data structures,1,7.3,488,1
+LF-1889,2026-03-23,Saturday,Afternoon (12PM-5PM),Cafeteria,ID/Wallet,Blue,Blue leather bi-fold wallet with cash,1,4.2,1084,1
+LF-1890,2026-01-22,Monday,Evening (5PM-9PM),Gymnasium,Tumbler/Bottle,Gray,Gray hydroflask style bottle with stickers,1,15.0,1306,1
+LF-1891,2026-07-02,Wednesday,Afternoon (12PM-5PM),Main Library,ID/Wallet,Red,Red leather bi-fold wallet with cash,1,9.0,1959,1
+LF-1892,2026-01-08,Monday,Morning (7AM-12PM),Student Center,Umbrella,Black,Black large golf umbrella,0,1.3,318,0
+LF-1893,2026-05-26,Friday,Evening (5PM-9PM),Student Center,Umbrella,White,White foldable automatic umbrella,1,1.7,430,1
+LF-1894,2026-04-29,Saturday,Afternoon (12PM-5PM),Student Center,ID/Wallet,Blue,Blue student university id card with lanyard,1,0.6,432,1
+LF-1895,2026-04-28,Wednesday,Afternoon (12PM-5PM),Main Library,Electronics,White,White wireless earbuds in charging case,1,14.6,14031,1
+LF-1896,2026-04-06,Wednesday,Evening (5PM-9PM),Science Hall,ID/Wallet,Blue,Blue leather bi-fold wallet with cash,1,3.1,1010,1
+LF-1897,2026-02-05,Friday,Evening (5PM-9PM),Main Library,Keys,Blue,Blue car key fob and padlock key,0,11.2,124,1
+LF-1898,2026-06-17,Tuesday,Afternoon (12PM-5PM),Main Library,Tumbler/Bottle,Green,Green hydroflask style bottle with stickers,0,18.1,619,0
+LF-1899,2026-01-12,Friday,Evening (5PM-9PM),Cafeteria,Tumbler/Bottle,Blue,Blue hydroflask style bottle with stickers,1,1.9,385,1
+LF-1900,2026-04-21,Wednesday,Evening (5PM-9PM),Gymnasium,Tumbler/Bottle,Gray,Gray hydroflask style bottle with stickers,0,13.8,689,0
+LF-1901,2026-02-20,Wednesday,Evening (5PM-9PM),Gymnasium,Umbrella,Red,Red large golf umbrella,1,13.1,415,1
+LF-1902,2026-06-25,Thursday,Evening (5PM-9PM),Science Hall,Clothing/Bag,Red,Red prescription eyeglasses in case,1,7.8,497,0
+LF-1903,2026-06-15,Thursday,Afternoon (12PM-5PM),Main Library,Electronics,Red,Red wireless earbuds in charging case,0,17.9,14153,0
+LF-1904,2026-01-28,Monday,Morning (7AM-12PM),Student Center,Electronics,Green,Green iphone charger cable and adapter,0,1.6,12293,1
+LF-1905,2026-04-27,Friday,Afternoon (12PM-5PM),Main Library,ID/Wallet,Green,Green coin pouch with transit card,1,0.8,1877,1
+LF-1906,2026-01-13,Tuesday,Afternoon (12PM-5PM),Main Library,Keys,Blue,Blue set of 3 brass keys on ring,0,5.0,496,1
+LF-1907,2026-04-24,Wednesday,Morning (7AM-12PM),Student Center,Keys,Blue,Blue car key fob and padlock key,1,9.3,192,1
+LF-1908,2026-04-28,Saturday,Evening (5PM-9PM),Gymnasium,Keys,Red,Red car key fob and padlock key,1,3.1,116,1
+LF-1909,2026-02-24,Thursday,Afternoon (12PM-5PM),Cafeteria,Tumbler/Bottle,Silver,Silver hydroflask style bottle with stickers,0,5.6,1024,1
+LF-1910,2026-01-10,Wednesday,Morning (7AM-12PM),Engineering Building,Tumbler/Bottle,Green,Green hydroflask style bottle with stickers,0,6.7,789,0
+LF-1911,2026-06-18,Tuesday,Afternoon (12PM-5PM),Student Center,Books/Notes,Gray,Gray binder with printed handouts,0,3.2,1087,0
+LF-1912,2026-02-21,Monday,Afternoon (12PM-5PM),Engineering Building,Electronics,Red,Red iphone charger cable and adapter,1,9.6,9308,1
+LF-1913,2026-03-31,Friday,Evening (5PM-9PM),Engineering Building,Books/Notes,Blue,Blue spiral notebook data structures,0,7.2,783,0
+LF-1914,2026-05-02,Wednesday,Morning (7AM-12PM),Engineering Building,Electronics,Gray,Gray flash drive 64gb,1,11.6,843,1
+LF-1915,2026-05-06,Monday,Afternoon (12PM-5PM),Main Library,Electronics,Red,Red wireless earbuds in charging case,0,5.8,3579,1
+LF-1916,2026-06-09,Thursday,Evening (5PM-9PM),Engineering Building,Umbrella,White,White large golf umbrella,0,1.8,352,0
+LF-1917,2026-01-24,Saturday,Morning (7AM-12PM),Student Center,Keys,Blue,Blue set of 3 brass keys on ring,0,15.3,65,1
+LF-1918,2026-02-23,Friday,Evening (5PM-9PM),Main Library,ID/Wallet,Silver,Silver coin pouch with transit card,1,0.9,1272,1
+LF-1919,2026-02-18,Saturday,Afternoon (12PM-5PM),Main Library,Tumbler/Bottle,Blue,Blue hydroflask style bottle with stickers,0,17.7,822,1
+LF-1920,2026-02-11,Wednesday,Afternoon (12PM-5PM),Main Library,Tumbler/Bottle,Green,Green clear plastic sports water bottle,0,2.5,332,1
+LF-1921,2026-05-20,Saturday,Evening (5PM-9PM),Student Center,Books/Notes,Green,Green spiral notebook data structures,0,5.3,859,0
+LF-1922,2026-04-26,Thursday,Afternoon (12PM-5PM),Main Library,ID/Wallet,Silver,Silver student university id card with lanyard,1,4.0,1159,1
+LF-1923,2026-06-20,Wednesday,Afternoon (12PM-5PM),Main Library,Books/Notes,Gray,Gray spiral notebook data structures,1,9.2,800,1
+LF-1924,2026-05-21,Thursday,Evening (5PM-9PM),Engineering Building,ID/Wallet,Green,Green student university id card with lanyard,1,2.0,312,1
+LF-1925,2026-06-02,Thursday,Morning (7AM-12PM),Main Library,Tumbler/Bottle,Green,Green hydroflask style bottle with stickers,1,5.3,1415,0
+LF-1926,2026-04-15,Tuesday,Afternoon (12PM-5PM),Gymnasium,Keys,Silver,Silver car key fob and padlock key,0,9.6,418,1
+LF-1927,2026-04-04,Wednesday,Afternoon (12PM-5PM),Main Library,Umbrella,Silver,Silver compact travel umbrella,0,0.9,261,0
+LF-1928,2026-02-27,Wednesday,Afternoon (12PM-5PM),Student Center,Tumbler/Bottle,Silver,Silver insulated stainless steel tumbler,0,11.9,211,0
+LF-1929,2026-03-27,Wednesday,Evening (5PM-9PM),Cafeteria,ID/Wallet,Silver,Silver leather bi-fold wallet with cash,1,10.1,1850,1
+LF-1930,2026-06-07,Wednesday,Evening (5PM-9PM),Main Library,Electronics,Gray,Gray iphone charger cable and adapter,1,5.4,6068,1
+LF-1931,2026-02-26,Wednesday,Morning (7AM-12PM),Main Library,ID/Wallet,White,White cardholder with library card,1,7.9,1167,1
+LF-1932,2026-05-27,Thursday,Morning (7AM-12PM),Student Center,Books/Notes,Green,Green binder with printed handouts,0,3.6,1121,1
+LF-1933,2026-03-18,Monday,Afternoon (12PM-5PM),Cafeteria,ID/Wallet,Gray,Gray leather bi-fold wallet with cash,1,4.1,268,1
+LF-1934,2026-01-16,Saturday,Afternoon (12PM-5PM),Engineering Building,Umbrella,Blue,Blue compact travel umbrella,0,1.0,258,0
+LF-1935,2026-03-29,Tuesday,Morning (7AM-12PM),Engineering Building,Clothing/Bag,Black,Black prescription eyeglasses in case,0,5.0,2025,1
+LF-1936,2026-03-07,Monday,Evening (5PM-9PM),Gymnasium,Electronics,Green,Green iphone charger cable and adapter,0,3.8,3975,0
+LF-1937,2026-06-01,Monday,Morning (7AM-12PM),Engineering Building,Tumbler/Bottle,Silver,Silver insulated stainless steel tumbler,0,11.0,1310,0
+LF-1938,2026-01-14,Monday,Afternoon (12PM-5PM),Main Library,Tumbler/Bottle,Red,Red clear plastic sports water bottle,0,2.8,449,1
+LF-1939,2026-01-19,Wednesday,Morning (7AM-12PM),Main Library,Books/Notes,Red,Red binder with printed handouts,0,3.9,976,1
+LF-1940,2026-01-25,Friday,Afternoon (12PM-5PM),Student Center,Clothing/Bag,Silver,Silver prescription eyeglasses in case,0,13.7,450,0
+LF-1941,2026-02-05,Friday,Afternoon (12PM-5PM),Cafeteria,Tumbler/Bottle,Silver,Silver clear plastic sports water bottle,0,2.4,1096,0
+LF-1942,2026-02-02,Wednesday,Afternoon (12PM-5PM),Main Library,Keys,Gray,Gray car key fob and padlock key,0,0.5,372,0
+LF-1943,2026-06-25,Friday,Afternoon (12PM-5PM),Cafeteria,Keys,Gray,Gray set of 3 brass keys on ring,1,5.6,64,1
+LF-1944,2026-01-16,Friday,Evening (5PM-9PM),Main Library,Electronics,Silver,Silver wireless earbuds in charging case,0,14.7,5349,1
+LF-1945,2026-05-21,Friday,Morning (7AM-12PM),Student Center,ID/Wallet,Silver,Silver leather bi-fold wallet with cash,1,1.3,468,1
+LF-1946,2026-01-08,Friday,Evening (5PM-9PM),Engineering Building,ID/Wallet,Red,Red coin pouch with transit card,1,1.3,1272,1
+LF-1947,2026-06-10,Friday,Afternoon (12PM-5PM),Main Library,ID/Wallet,Green,Green cardholder with library card,1,2.4,308,1
+LF-1948,2026-04-05,Saturday,Afternoon (12PM-5PM),Science Hall,Umbrella,Silver,Silver compact travel umbrella,1,2.2,312,0
+LF-1949,2026-04-21,Monday,Evening (5PM-9PM),Cafeteria,Tumbler/Bottle,White,White clear plastic sports water bottle,0,10.1,1464,1
+LF-1950,2026-03-09,Monday,Evening (5PM-9PM),Main Library,Umbrella,White,White large golf umbrella,0,1.3,565,0
+LF-1951,2026-01-20,Monday,Afternoon (12PM-5PM),Student Center,Clothing/Bag,Gray,Gray prescription eyeglasses in case,1,9.9,1999,1
+LF-1952,2026-05-02,Wednesday,Evening (5PM-9PM),Science Hall,ID/Wallet,Green,Green student university id card with lanyard,1,2.8,608,0
+LF-1953,2026-05-14,Saturday,Evening (5PM-9PM),Engineering Building,Clothing/Bag,Blue,Blue prescription eyeglasses in case,1,3.1,1496,1
+LF-1954,2026-05-08,Monday,Morning (7AM-12PM),Cafeteria,Tumbler/Bottle,Blue,Blue insulated stainless steel tumbler,0,10.6,870,1
+LF-1955,2026-03-26,Wednesday,Morning (7AM-12PM),Student Center,Tumbler/Bottle,Silver,Silver clear plastic sports water bottle,1,3.0,456,1
+LF-1956,2026-06-07,Tuesday,Morning (7AM-12PM),Engineering Building,Electronics,Blue,Blue scientific calculator casio,1,4.7,10823,1
+LF-1957,2026-06-03,Tuesday,Evening (5PM-9PM),Main Library,Tumbler/Bottle,Red,Red clear plastic sports water bottle,1,2.9,1371,1
+LF-1958,2026-04-11,Saturday,Evening (5PM-9PM),Engineering Building,Clothing/Bag,Blue,Blue zip-up hoodie jacket,0,5.9,2166,1
+LF-1959,2026-04-20,Friday,Afternoon (12PM-5PM),Cafeteria,ID/Wallet,Red,Red cardholder with library card,1,1.6,1312,1
+LF-1960,2026-03-10,Friday,Afternoon (12PM-5PM),Main Library,Electronics,White,White flash drive 64gb,0,4.1,13047,1
+LF-1961,2026-04-11,Monday,Morning (7AM-12PM),Student Center,Umbrella,White,White foldable automatic umbrella,1,0.8,454,1
+LF-1962,2026-04-17,Saturday,Afternoon (12PM-5PM),Student Center,Electronics,Gray,Gray flash drive 64gb,1,17.8,10679,1
+LF-1963,2026-05-22,Tuesday,Morning (7AM-12PM),Student Center,Tumbler/Bottle,Red,Red clear plastic sports water bottle,0,19.2,1047,0
+LF-1964,2026-03-18,Saturday,Morning (7AM-12PM),Main Library,Electronics,Red,Red iphone charger cable and adapter,1,2.7,8420,1
+LF-1965,2026-06-27,Wednesday,Evening (5PM-9PM),Gymnasium,Electronics,Silver,Silver wireless earbuds in charging case,0,9.0,6142,1
+LF-1966,2026-01-12,Friday,Afternoon (12PM-5PM),Admin Building,Umbrella,Silver,Silver foldable automatic umbrella,1,8.0,528,1
+LF-1967,2026-06-18,Thursday,Afternoon (12PM-5PM),Gymnasium,ID/Wallet,Red,Red coin pouch with transit card,1,1.1,777,1
+LF-1968,2026-01-22,Saturday,Morning (7AM-12PM),Main Library,Electronics,Gray,Gray flash drive 64gb,1,9.8,13809,1
+LF-1969,2026-05-06,Monday,Afternoon (12PM-5PM),Main Library,Electronics,Green,Green iphone charger cable and adapter,0,5.0,5170,0
+LF-1970,2026-05-25,Saturday,Morning (7AM-12PM),Science Hall,ID/Wallet,Red,Red cardholder with library card,1,9.9,475,0
+LF-1971,2026-07-03,Friday,Evening (5PM-9PM),Engineering Building,Tumbler/Bottle,Blue,Blue insulated stainless steel tumbler,0,8.1,769,0
+LF-1972,2026-06-02,Thursday,Morning (7AM-12PM),Student Center,Umbrella,Gray,Gray foldable automatic umbrella,1,11.9,537,0
+LF-1973,2026-06-02,Thursday,Evening (5PM-9PM),Student Center,Tumbler/Bottle,Gray,Gray clear plastic sports water bottle,1,0.9,1498,1
+LF-1974,2026-01-29,Tuesday,Afternoon (12PM-5PM),Cafeteria,Keys,Red,Red set of 3 brass keys on ring,1,0.8,494,1
+LF-1975,2026-04-26,Monday,Afternoon (12PM-5PM),Main Library,Electronics,Green,Green black powerbank 10000mah,1,4.3,10699,1
+LF-1976,2026-01-18,Tuesday,Afternoon (12PM-5PM),Cafeteria,Tumbler/Bottle,Green,Green clear plastic sports water bottle,0,2.5,836,1
+LF-1977,2026-02-04,Tuesday,Afternoon (12PM-5PM),Engineering Building,Books/Notes,White,White binder with printed handouts,1,1.3,488,1
+LF-1978,2026-04-27,Friday,Morning (7AM-12PM),Science Hall,Tumbler/Bottle,Silver,Silver hydroflask style bottle with stickers,0,1.8,627,0
+LF-1979,2026-01-24,Wednesday,Afternoon (12PM-5PM),Cafeteria,Keys,Silver,Silver car key fob and padlock key,0,3.6,302,1
+LF-1980,2026-05-02,Friday,Morning (7AM-12PM),Engineering Building,Keys,Red,Red dorm room key with keychain,0,8.2,174,0
+LF-1981,2026-04-20,Tuesday,Evening (5PM-9PM),Admin Building,Keys,Green,Green dorm room key with keychain,1,5.2,395,1
+LF-1982,2026-03-27,Wednesday,Evening (5PM-9PM),Gymnasium,Tumbler/Bottle,Black,Black hydroflask style bottle with stickers,0,13.5,1224,0
+LF-1983,2026-01-19,Saturday,Afternoon (12PM-5PM),Cafeteria,Books/Notes,Silver,Silver textbook information systems,0,0.7,260,0
+LF-1984,2026-06-13,Thursday,Afternoon (12PM-5PM),Main Library,Electronics,Silver,Silver black powerbank 10000mah,0,1.9,6266,0
+LF-1985,2026-04-11,Tuesday,Afternoon (12PM-5PM),Cafeteria,Clothing/Bag,White,White canvas tote bag,1,6.6,1241,0
+LF-1986,2026-03-31,Saturday,Afternoon (12PM-5PM),Main Library,Electronics,White,White scientific calculator casio,1,1.3,5734,1
+LF-1987,2026-01-28,Thursday,Afternoon (12PM-5PM),Main Library,Clothing/Bag,Red,Red zip-up hoodie jacket,1,5.3,1442,1
+LF-1988,2026-05-31,Friday,Afternoon (12PM-5PM),Main Library,ID/Wallet,White,White cardholder with library card,1,6.2,1900,1
+LF-1989,2026-03-30,Monday,Afternoon (12PM-5PM),Student Center,Tumbler/Bottle,Red,Red insulated stainless steel tumbler,1,3.1,456,1
+LF-1990,2026-05-02,Thursday,Afternoon (12PM-5PM),Admin Building,Umbrella,Gray,Gray foldable automatic umbrella,0,14.1,221,0
+LF-1991,2026-01-14,Monday,Afternoon (12PM-5PM),Student Center,Books/Notes,Silver,Silver spiral notebook data structures,0,4.9,155,0
+LF-1992,2026-06-02,Wednesday,Evening (5PM-9PM),Main Library,Books/Notes,Green,Green binder with printed handouts,1,10.3,493,0
+LF-1993,2026-02-01,Tuesday,Morning (7AM-12PM),Student Center,Books/Notes,Black,Black spiral notebook data structures,0,8.5,210,1
+LF-1994,2026-05-17,Tuesday,Afternoon (12PM-5PM),Main Library,Electronics,Blue,Blue black powerbank 10000mah,0,6.4,630,0
+LF-1995,2026-05-13,Tuesday,Afternoon (12PM-5PM),Student Center,Keys,Green,Green car key fob and padlock key,1,3.1,477,1
+LF-1996,2026-06-22,Wednesday,Evening (5PM-9PM),Main Library,ID/Wallet,White,White coin pouch with transit card,1,3.7,1190,1
+LF-1997,2026-05-20,Tuesday,Morning (7AM-12PM),Student Center,Clothing/Bag,Green,Green black backpack with pencil case,0,5.8,1963,0
+LF-1998,2026-01-11,Friday,Morning (7AM-12PM),Engineering Building,Books/Notes,Red,Red binder with printed handouts,0,12.8,1091,0
+LF-1999,2026-03-27,Wednesday,Evening (5PM-9PM),Engineering Building,Tumbler/Bottle,Black,Black clear plastic sports water bottle,0,1.3,712,1

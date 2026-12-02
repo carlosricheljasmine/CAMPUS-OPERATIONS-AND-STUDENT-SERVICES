@@ -1,0 +1,8 @@
+Location,Total_Items,Unclaimed_Items,Recovery_Rate_Pct,Avg_TurnIn_Hours,Actionable_Recommendation
+Student Center,233,104,55.4,6.8,PROCESS FIX: Enforce end-of-shift custodian turn-in protocol.
+Main Library,296,102,65.5,6.1,ROUTINE: Maintain current front-desk logging.
+Engineering Building,156,73,53.2,6.1,ROUTINE: Maintain current front-desk logging.
+Cafeteria,132,57,56.8,7.0,PROCESS FIX: Enforce end-of-shift custodian turn-in protocol.
+Gymnasium,82,46,43.9,8.3,PROCESS FIX: Enforce end-of-shift custodian turn-in protocol.
+Science Hall,69,42,39.1,6.3,ROUTINE: Maintain current front-desk logging.
+Admin Building,32,14,56.2,7.2,PROCESS FIX: Enforce end-of-shift custodian turn-in protocol.
